@@ -1,0 +1,3074 @@
+[
+ {
+  "scenario": "n08-cart-once-s1",
+  "resource": "A",
+  "at": 3096,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 4,
+   "over": 1664,
+   "finish": 13083,
+   "arm_waits": 4,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 3,
+   "over": 1505,
+   "finish": 13056,
+   "seconds": 0.18,
+   "reordered": 22,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 3,
+   "over": 1505,
+   "finish": 13056,
+   "seconds": 1.59,
+   "reordered": 3,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-once-s1",
+  "resource": "A",
+  "at": 6193,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 3,
+   "over": 1892,
+   "finish": 13212,
+   "arm_waits": 3,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 3,
+   "over": 1892,
+   "finish": 13212,
+   "seconds": 0.18,
+   "reordered": 0,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 3,
+   "over": 1892,
+   "finish": 13212,
+   "seconds": 0.08,
+   "reordered": 0,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-once-s1",
+  "resource": "B",
+  "at": 3096,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 3,
+   "over": 782,
+   "finish": 12846,
+   "arm_waits": 1,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 71,
+   "finish": 12634,
+   "seconds": 5.56,
+   "reordered": 11,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 71,
+   "finish": 12634,
+   "seconds": 0.23,
+   "reordered": 6,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-once-s1",
+  "resource": "B",
+  "at": 6193,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 3,
+   "over": 2205,
+   "finish": 12968,
+   "arm_waits": 1,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 772,
+   "finish": 12518,
+   "seconds": 0.51,
+   "reordered": 15,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 772,
+   "finish": 12518,
+   "seconds": 0.27,
+   "reordered": 15,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-once-s1",
+  "resource": "centrifuge",
+  "at": 3096,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 4,
+   "over": 1607,
+   "finish": 13064,
+   "arm_waits": 5,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 1015,
+   "finish": 12494,
+   "seconds": 6.78,
+   "reordered": 33,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 1015,
+   "finish": 12494,
+   "seconds": 9.66,
+   "reordered": 14,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-once-s1",
+  "resource": "centrifuge",
+  "at": 6193,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 2,
+   "over": 720,
+   "finish": 12641,
+   "arm_waits": 1,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 625,
+   "finish": 12641,
+   "seconds": 0.09,
+   "reordered": 8,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 625,
+   "finish": 12641,
+   "seconds": 0.09,
+   "reordered": 0,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-once-s1",
+  "resource": "counter",
+  "at": 3096,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 3,
+   "over": 969,
+   "finish": 13177,
+   "arm_waits": 6,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 612,
+   "finish": 13177,
+   "seconds": 0.34,
+   "reordered": 0,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 612,
+   "finish": 13177,
+   "seconds": 0.27,
+   "reordered": 0,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-once-s1",
+  "resource": "counter",
+  "at": 6193,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 3,
+   "over": 3302,
+   "finish": 13392,
+   "arm_waits": 3,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 3,
+   "over": 3302,
+   "finish": 13392,
+   "seconds": 0.11,
+   "reordered": 0,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 3,
+   "over": 3302,
+   "finish": 13392,
+   "seconds": 0.1,
+   "reordered": 0,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-once-s1",
+  "resource": "liquid_handler",
+  "at": 3096,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 5,
+   "over": 3279,
+   "finish": 13747,
+   "arm_waits": 4,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 3,
+   "over": 2286,
+   "finish": 13747,
+   "seconds": 2.33,
+   "reordered": 13,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 3,
+   "over": 2286,
+   "finish": 13747,
+   "seconds": 0.58,
+   "reordered": 3,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-once-s1",
+  "resource": "liquid_handler",
+  "at": 6193,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 2,
+   "over": 931,
+   "finish": 13192,
+   "arm_waits": 2,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 3,
+   "over": 1832,
+   "finish": 13192,
+   "seconds": 0.23,
+   "reordered": 5,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 3,
+   "over": 1832,
+   "finish": 13192,
+   "seconds": 0.11,
+   "reordered": 0,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-once-s1",
+  "resource": "incubator",
+  "at": 3096,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 9,
+   "over": 11121,
+   "finish": 14167,
+   "arm_waits": 3,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "feasible",
+   "broken": 4,
+   "over": 3240,
+   "finish": 13764,
+   "seconds": 20.74,
+   "reordered": 33,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "feasible",
+   "broken": 4,
+   "over": 3240,
+   "finish": 13764,
+   "seconds": 10.05,
+   "reordered": 14,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-once-s1",
+  "resource": "incubator",
+  "at": 6193,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 9,
+   "over": 24726,
+   "finish": 16542,
+   "arm_waits": 1,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 7,
+   "over": 20751,
+   "finish": 16118,
+   "seconds": 18.22,
+   "reordered": 15,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 7,
+   "over": 20751,
+   "finish": 16118,
+   "seconds": 3.59,
+   "reordered": 12,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-once-s2",
+  "resource": "A",
+  "at": 3096,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 5,
+   "over": 744,
+   "finish": 13083,
+   "arm_waits": 5,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 628,
+   "finish": 13056,
+   "seconds": 1.51,
+   "reordered": 9,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 628,
+   "finish": 13056,
+   "seconds": 1.5,
+   "reordered": 6,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-once-s2",
+  "resource": "A",
+  "at": 6193,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 2,
+   "over": 741,
+   "finish": 12641,
+   "arm_waits": 1,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 40,
+   "finish": 12462,
+   "seconds": 0.14,
+   "reordered": 3,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 40,
+   "finish": 12462,
+   "seconds": 0.14,
+   "reordered": 3,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-once-s2",
+  "resource": "B",
+  "at": 3096,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 3,
+   "over": 900,
+   "finish": 12875,
+   "arm_waits": 2,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 71,
+   "finish": 12634,
+   "seconds": 4.36,
+   "reordered": 24,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 71,
+   "finish": 12634,
+   "seconds": 5.41,
+   "reordered": 9,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-once-s2",
+  "resource": "B",
+  "at": 6193,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 3,
+   "over": 2263,
+   "finish": 12968,
+   "arm_waits": 1,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 809,
+   "finish": 12518,
+   "seconds": 0.38,
+   "reordered": 15,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 809,
+   "finish": 12518,
+   "seconds": 0.31,
+   "reordered": 15,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-once-s2",
+  "resource": "centrifuge",
+  "at": 3096,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 5,
+   "over": 3161,
+   "finish": 13475,
+   "arm_waits": 6,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 1484,
+   "finish": 12484,
+   "seconds": 4.34,
+   "reordered": 19,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 1484,
+   "finish": 12484,
+   "seconds": 1.24,
+   "reordered": 8,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-once-s2",
+  "resource": "centrifuge",
+  "at": 6193,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 2,
+   "over": 741,
+   "finish": 12641,
+   "arm_waits": 1,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 606,
+   "finish": 12641,
+   "seconds": 0.07,
+   "reordered": 8,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 606,
+   "finish": 12641,
+   "seconds": 0.1,
+   "reordered": 0,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-once-s2",
+  "resource": "counter",
+  "at": 3096,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 9,
+   "over": 1540,
+   "finish": 13177,
+   "arm_waits": 5,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 620,
+   "finish": 13177,
+   "seconds": 1.23,
+   "reordered": 24,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 620,
+   "finish": 13177,
+   "seconds": 0.41,
+   "reordered": 3,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-once-s2",
+  "resource": "counter",
+  "at": 6193,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 3,
+   "over": 2119,
+   "finish": 12920,
+   "arm_waits": 2,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 1574,
+   "finish": 12696,
+   "seconds": 0.62,
+   "reordered": 15,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 1574,
+   "finish": 12696,
+   "seconds": 0.24,
+   "reordered": 12,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-once-s2",
+  "resource": "liquid_handler",
+  "at": 3096,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 9,
+   "over": 3614,
+   "finish": 13747,
+   "arm_waits": 5,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 3,
+   "over": 2241,
+   "finish": 13767,
+   "seconds": 2.84,
+   "reordered": 22,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 3,
+   "over": 2241,
+   "finish": 13767,
+   "seconds": 7.74,
+   "reordered": 16,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-once-s2",
+  "resource": "liquid_handler",
+  "at": 6193,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 2,
+   "over": 603,
+   "finish": 13182,
+   "arm_waits": 1,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 603,
+   "finish": 13182,
+   "seconds": 0.1,
+   "reordered": 0,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 603,
+   "finish": 13182,
+   "seconds": 0.11,
+   "reordered": 0,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-once-s2",
+  "resource": "incubator",
+  "at": 3096,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 9,
+   "over": 11210,
+   "finish": 14127,
+   "arm_waits": 3,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "feasible",
+   "broken": 5,
+   "over": 4049,
+   "finish": 13950,
+   "seconds": 20.06,
+   "reordered": 34,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "feasible",
+   "broken": 5,
+   "over": 4049,
+   "finish": 13950,
+   "seconds": 10.05,
+   "reordered": 6,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-once-s2",
+  "resource": "incubator",
+  "at": 6193,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 9,
+   "over": 24757,
+   "finish": 16542,
+   "arm_waits": 1,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "feasible",
+   "broken": 7,
+   "over": 20782,
+   "finish": 16118,
+   "seconds": 20.17,
+   "reordered": 15,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 7,
+   "over": 20782,
+   "finish": 16118,
+   "seconds": 7.94,
+   "reordered": 12,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-stag-s1",
+  "resource": "A",
+  "at": 3718,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 1,
+   "over": 120,
+   "finish": 15561,
+   "arm_waits": 2,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 0,
+   "over": 0,
+   "finish": 14964,
+   "seconds": 0.19,
+   "reordered": 28,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 0,
+   "over": 0,
+   "finish": 14964,
+   "seconds": 1.62,
+   "reordered": 21,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-stag-s1",
+  "resource": "A",
+  "at": 7437,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 2,
+   "over": 420,
+   "finish": 15533,
+   "arm_waits": 2,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 420,
+   "finish": 15294,
+   "seconds": 0.09,
+   "reordered": 16,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 420,
+   "finish": 15294,
+   "seconds": 0.09,
+   "reordered": 6,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-stag-s1",
+  "resource": "B",
+  "at": 3718,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 2,
+   "over": 624,
+   "finish": 15444,
+   "arm_waits": 1,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 0,
+   "over": 0,
+   "finish": 14874,
+   "seconds": 0.17,
+   "reordered": 5,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "feasible",
+   "broken": 0,
+   "over": 0,
+   "finish": 14874,
+   "seconds": 10.07,
+   "reordered": 12,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-stag-s1",
+  "resource": "B",
+  "at": 7437,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 0,
+   "over": 0,
+   "finish": 14934,
+   "arm_waits": 2,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 0,
+   "over": 0,
+   "finish": 14874,
+   "seconds": 0.08,
+   "reordered": 3,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 0,
+   "over": 0,
+   "finish": 14874,
+   "seconds": 0.13,
+   "reordered": 3,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-stag-s1",
+  "resource": "centrifuge",
+  "at": 3718,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 3,
+   "over": 2196,
+   "finish": 16044,
+   "arm_waits": 1,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 1201,
+   "finish": 15208,
+   "seconds": 2.28,
+   "reordered": 36,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "feasible",
+   "broken": 1,
+   "over": 1201,
+   "finish": 15208,
+   "seconds": 10.08,
+   "reordered": 29,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-stag-s1",
+  "resource": "centrifuge",
+  "at": 7437,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 2,
+   "over": 382,
+   "finish": 15514,
+   "arm_waits": 3,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 370,
+   "finish": 15275,
+   "seconds": 0.11,
+   "reordered": 15,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 370,
+   "finish": 15275,
+   "seconds": 0.11,
+   "reordered": 9,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-stag-s1",
+  "resource": "counter",
+  "at": 3718,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 2,
+   "over": 586,
+   "finish": 15425,
+   "arm_waits": 2,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 282,
+   "finish": 14874,
+   "seconds": 0.33,
+   "reordered": 33,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 282,
+   "finish": 14874,
+   "seconds": 2.74,
+   "reordered": 21,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-stag-s1",
+  "resource": "counter",
+  "at": 7437,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 0,
+   "over": 0,
+   "finish": 14885,
+   "arm_waits": 3,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 0,
+   "over": 0,
+   "finish": 14874,
+   "seconds": 0.08,
+   "reordered": 9,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 0,
+   "over": 0,
+   "finish": 14874,
+   "seconds": 0.08,
+   "reordered": 3,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-stag-s1",
+  "resource": "liquid_handler",
+  "at": 3718,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 2,
+   "over": 167,
+   "finish": 15215,
+   "arm_waits": 2,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 0,
+   "over": 0,
+   "finish": 14874,
+   "seconds": 0.2,
+   "reordered": 27,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 0,
+   "over": 0,
+   "finish": 14874,
+   "seconds": 1.07,
+   "reordered": 12,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-stag-s1",
+  "resource": "liquid_handler",
+  "at": 7437,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 4,
+   "over": 754,
+   "finish": 15771,
+   "arm_waits": 2,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 392,
+   "finish": 15206,
+   "seconds": 0.11,
+   "reordered": 14,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 392,
+   "finish": 15206,
+   "seconds": 0.09,
+   "reordered": 11,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-stag-s1",
+  "resource": "incubator",
+  "at": 3718,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 6,
+   "over": 10964,
+   "finish": 17153,
+   "arm_waits": 2,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 3468,
+   "finish": 14874,
+   "seconds": 0.34,
+   "reordered": 31,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "feasible",
+   "broken": 2,
+   "over": 3468,
+   "finish": 14874,
+   "seconds": 10.07,
+   "reordered": 32,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-stag-s1",
+  "resource": "incubator",
+  "at": 7437,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 7,
+   "over": 13308,
+   "finish": 18144,
+   "arm_waits": 2,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 4,
+   "over": 6702,
+   "finish": 16945,
+   "seconds": 2.55,
+   "reordered": 21,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 4,
+   "over": 6702,
+   "finish": 16945,
+   "seconds": 0.15,
+   "reordered": 12,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-stag-s2",
+  "resource": "A",
+  "at": 3722,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 3,
+   "over": 801,
+   "finish": 15981,
+   "arm_waits": 2,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 508,
+   "finish": 14886,
+   "seconds": 0.16,
+   "reordered": 30,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "feasible",
+   "broken": 1,
+   "over": 508,
+   "finish": 14886,
+   "seconds": 10.05,
+   "reordered": 19,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-stag-s2",
+  "resource": "A",
+  "at": 7443,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 2,
+   "over": 892,
+   "finish": 16016,
+   "arm_waits": 2,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 221,
+   "finish": 15300,
+   "seconds": 0.16,
+   "reordered": 22,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 221,
+   "finish": 15300,
+   "seconds": 0.13,
+   "reordered": 14,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-stag-s2",
+  "resource": "B",
+  "at": 3722,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 0,
+   "over": 0,
+   "finish": 14992,
+   "arm_waits": 1,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 0,
+   "over": 0,
+   "finish": 14886,
+   "seconds": 0.16,
+   "reordered": 12,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 0,
+   "over": 0,
+   "finish": 14886,
+   "seconds": 0.54,
+   "reordered": 0,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-stag-s2",
+  "resource": "B",
+  "at": 7443,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 2,
+   "over": 874,
+   "finish": 16007,
+   "arm_waits": 2,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 423,
+   "finish": 15442,
+   "seconds": 0.29,
+   "reordered": 18,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 423,
+   "finish": 15442,
+   "seconds": 0.14,
+   "reordered": 12,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-stag-s2",
+  "resource": "centrifuge",
+  "at": 3722,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 3,
+   "over": 2901,
+   "finish": 16581,
+   "arm_waits": 2,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 1634,
+   "finish": 15212,
+   "seconds": 0.84,
+   "reordered": 41,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 1634,
+   "finish": 15212,
+   "seconds": 6.24,
+   "reordered": 24,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-stag-s2",
+  "resource": "centrifuge",
+  "at": 7443,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 2,
+   "over": 892,
+   "finish": 16016,
+   "arm_waits": 2,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 644,
+   "finish": 15451,
+   "seconds": 0.37,
+   "reordered": 21,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 644,
+   "finish": 15451,
+   "seconds": 0.16,
+   "reordered": 14,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-stag-s2",
+  "resource": "counter",
+  "at": 3722,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 2,
+   "over": 744,
+   "finish": 15962,
+   "arm_waits": 3,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 226,
+   "finish": 14886,
+   "seconds": 0.22,
+   "reordered": 32,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 226,
+   "finish": 14886,
+   "seconds": 3.46,
+   "reordered": 18,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-stag-s2",
+  "resource": "counter",
+  "at": 7443,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 2,
+   "over": 874,
+   "finish": 16007,
+   "arm_waits": 2,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 423,
+   "finish": 15442,
+   "seconds": 0.46,
+   "reordered": 18,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 423,
+   "finish": 15442,
+   "seconds": 0.14,
+   "reordered": 12,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-stag-s2",
+  "resource": "liquid_handler",
+  "at": 3722,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 1,
+   "over": 17,
+   "finish": 15752,
+   "arm_waits": 3,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 0,
+   "over": 0,
+   "finish": 14886,
+   "seconds": 0.23,
+   "reordered": 33,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 0,
+   "over": 0,
+   "finish": 14886,
+   "seconds": 0.58,
+   "reordered": 14,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-stag-s2",
+  "resource": "liquid_handler",
+  "at": 7443,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 2,
+   "over": 332,
+   "finish": 15787,
+   "arm_waits": 2,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 0,
+   "over": 0,
+   "finish": 15222,
+   "seconds": 0.33,
+   "reordered": 20,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 0,
+   "over": 0,
+   "finish": 15222,
+   "seconds": 0.12,
+   "reordered": 12,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-stag-s2",
+  "resource": "incubator",
+  "at": 3722,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 7,
+   "over": 7847,
+   "finish": 17283,
+   "arm_waits": 2,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 2978,
+   "finish": 14886,
+   "seconds": 0.19,
+   "reordered": 38,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 2978,
+   "finish": 14886,
+   "seconds": 8.77,
+   "reordered": 24,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-cart-stag-s2",
+  "resource": "incubator",
+  "at": 7443,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 7,
+   "over": 16900,
+   "finish": 18683,
+   "arm_waits": 2,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 3,
+   "over": 7176,
+   "finish": 16951,
+   "seconds": 1.49,
+   "reordered": 23,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 3,
+   "over": 7176,
+   "finish": 16951,
+   "seconds": 0.34,
+   "reordered": 16,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-once-s1",
+  "resource": "A",
+  "at": 2658,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 6,
+   "over": 3632,
+   "finish": 11803,
+   "arm_waits": 3,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 598,
+   "finish": 11862,
+   "seconds": 1.51,
+   "reordered": 43,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 598,
+   "finish": 11862,
+   "seconds": 6.0,
+   "reordered": 15,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-once-s1",
+  "resource": "A",
+  "at": 5316,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 4,
+   "over": 1322,
+   "finish": 11585,
+   "arm_waits": 1,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 4,
+   "over": 1082,
+   "finish": 11585,
+   "seconds": 0.26,
+   "reordered": 3,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 4,
+   "over": 1082,
+   "finish": 11585,
+   "seconds": 0.09,
+   "reordered": 3,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-once-s1",
+  "resource": "B",
+  "at": 2658,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 1,
+   "over": 122,
+   "finish": 10935,
+   "arm_waits": 3,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 28,
+   "finish": 10878,
+   "seconds": 0.68,
+   "reordered": 9,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 28,
+   "finish": 10878,
+   "seconds": 0.49,
+   "reordered": 3,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-once-s1",
+  "resource": "B",
+  "at": 5316,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 4,
+   "over": 1611,
+   "finish": 11672,
+   "arm_waits": 1,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 1006,
+   "finish": 11254,
+   "seconds": 0.22,
+   "reordered": 17,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 1006,
+   "finish": 11254,
+   "seconds": 0.11,
+   "reordered": 11,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-once-s1",
+  "resource": "centrifuge",
+  "at": 2658,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 6,
+   "over": 1494,
+   "finish": 11277,
+   "arm_waits": 4,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 0,
+   "over": 0,
+   "finish": 11276,
+   "seconds": 8.27,
+   "reordered": 39,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 0,
+   "over": 0,
+   "finish": 11276,
+   "seconds": 2.02,
+   "reordered": 8,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-once-s1",
+  "resource": "centrifuge",
+  "at": 5316,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 5,
+   "over": 4117,
+   "finish": 12032,
+   "arm_waits": 2,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 3,
+   "over": 3061,
+   "finish": 11395,
+   "seconds": 0.36,
+   "reordered": 13,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 3,
+   "over": 3061,
+   "finish": 11395,
+   "seconds": 0.19,
+   "reordered": 10,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-once-s1",
+  "resource": "counter",
+  "at": 2658,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 4,
+   "over": 1249,
+   "finish": 11237,
+   "arm_waits": 3,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 568,
+   "finish": 11237,
+   "seconds": 15.09,
+   "reordered": 38,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 568,
+   "finish": 11237,
+   "seconds": 2.17,
+   "reordered": 5,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-once-s1",
+  "resource": "counter",
+  "at": 5316,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 3,
+   "over": 818,
+   "finish": 11555,
+   "arm_waits": 1,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 544,
+   "finish": 11555,
+   "seconds": 0.1,
+   "reordered": 20,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 544,
+   "finish": 11555,
+   "seconds": 0.12,
+   "reordered": 5,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-once-s1",
+  "resource": "liquid_handler",
+  "at": 2658,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 6,
+   "over": 3321,
+   "finish": 11747,
+   "arm_waits": 2,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 1679,
+   "finish": 11747,
+   "seconds": 7.58,
+   "reordered": 44,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "feasible",
+   "broken": 2,
+   "over": 1679,
+   "finish": 11747,
+   "seconds": 10.07,
+   "reordered": 16,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-once-s1",
+  "resource": "liquid_handler",
+  "at": 5316,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 5,
+   "over": 4577,
+   "finish": 12305,
+   "arm_waits": 1,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 4,
+   "over": 3740,
+   "finish": 12305,
+   "seconds": 0.5,
+   "reordered": 17,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 4,
+   "over": 3740,
+   "finish": 12305,
+   "seconds": 0.08,
+   "reordered": 5,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-once-s1",
+  "resource": "incubator",
+  "at": 2658,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 10,
+   "over": 13915,
+   "finish": 13397,
+   "arm_waits": 4,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "feasible",
+   "broken": 4,
+   "over": 6555,
+   "finish": 12648,
+   "seconds": 20.13,
+   "reordered": 40,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "feasible",
+   "broken": 4,
+   "over": 6555,
+   "finish": 12648,
+   "seconds": 10.06,
+   "reordered": 12,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-once-s1",
+  "resource": "incubator",
+  "at": 5316,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 7,
+   "over": 17654,
+   "finish": 14346,
+   "arm_waits": 1,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 6,
+   "over": 14045,
+   "finish": 13923,
+   "seconds": 2.09,
+   "reordered": 16,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 6,
+   "over": 14045,
+   "finish": 13923,
+   "seconds": 0.17,
+   "reordered": 9,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-once-s2",
+  "resource": "A",
+  "at": 2787,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 4,
+   "over": 638,
+   "finish": 11721,
+   "arm_waits": 0,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 33,
+   "finish": 12193,
+   "seconds": 1.93,
+   "reordered": 32,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 33,
+   "finish": 12193,
+   "seconds": 7.42,
+   "reordered": 14,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-once-s2",
+  "resource": "A",
+  "at": 5574,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 2,
+   "over": 1188,
+   "finish": 11934,
+   "arm_waits": 0,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 1188,
+   "finish": 11897,
+   "seconds": 0.13,
+   "reordered": 20,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 1188,
+   "finish": 11897,
+   "seconds": 0.11,
+   "reordered": 3,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-once-s2",
+  "resource": "B",
+  "at": 2787,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 3,
+   "over": 363,
+   "finish": 11636,
+   "arm_waits": 1,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 3,
+   "finish": 11636,
+   "seconds": 0.34,
+   "reordered": 9,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 3,
+   "finish": 11636,
+   "seconds": 0.19,
+   "reordered": 0,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-once-s2",
+  "resource": "B",
+  "at": 5574,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 5,
+   "over": 1736,
+   "finish": 11936,
+   "arm_waits": 1,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 580,
+   "finish": 11719,
+   "seconds": 1.94,
+   "reordered": 17,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 580,
+   "finish": 11719,
+   "seconds": 2.83,
+   "reordered": 15,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-once-s2",
+  "resource": "centrifuge",
+  "at": 2787,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 1,
+   "over": 726,
+   "finish": 11148,
+   "arm_waits": 0,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 726,
+   "finish": 11148,
+   "seconds": 0.87,
+   "reordered": 0,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 726,
+   "finish": 11148,
+   "seconds": 0.15,
+   "reordered": 0,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-once-s2",
+  "resource": "centrifuge",
+  "at": 5574,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 4,
+   "over": 2611,
+   "finish": 12049,
+   "arm_waits": 0,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 760,
+   "finish": 11188,
+   "seconds": 0.46,
+   "reordered": 17,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "feasible",
+   "broken": 1,
+   "over": 760,
+   "finish": 11188,
+   "seconds": 10.46,
+   "reordered": 8,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-once-s2",
+  "resource": "counter",
+  "at": 2787,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 1,
+   "over": 844,
+   "finish": 11148,
+   "arm_waits": 0,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 844,
+   "finish": 11148,
+   "seconds": 0.7,
+   "reordered": 0,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 844,
+   "finish": 11148,
+   "seconds": 0.18,
+   "reordered": 0,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-once-s2",
+  "resource": "counter",
+  "at": 5574,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 5,
+   "over": 1626,
+   "finish": 11914,
+   "arm_waits": 2,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 540,
+   "finish": 11837,
+   "seconds": 1.46,
+   "reordered": 21,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 540,
+   "finish": 11837,
+   "seconds": 2.02,
+   "reordered": 12,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-once-s2",
+  "resource": "liquid_handler",
+  "at": 2787,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 6,
+   "over": 3785,
+   "finish": 12441,
+   "arm_waits": 0,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 1212,
+   "finish": 13166,
+   "seconds": 2.06,
+   "reordered": 35,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "feasible",
+   "broken": 2,
+   "over": 1212,
+   "finish": 13166,
+   "seconds": 10.04,
+   "reordered": 22,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-once-s2",
+  "resource": "liquid_handler",
+  "at": 5574,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 5,
+   "over": 3968,
+   "finish": 12654,
+   "arm_waits": 0,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 2438,
+   "finish": 12617,
+   "seconds": 0.18,
+   "reordered": 21,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 2438,
+   "finish": 12617,
+   "seconds": 0.22,
+   "reordered": 9,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-once-s2",
+  "resource": "incubator",
+  "at": 2787,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 7,
+   "over": 8231,
+   "finish": 12749,
+   "arm_waits": 2,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 2045,
+   "finish": 12440,
+   "seconds": 3.65,
+   "reordered": 36,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "feasible",
+   "broken": 2,
+   "over": 2045,
+   "finish": 12440,
+   "seconds": 10.04,
+   "reordered": 31,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-once-s2",
+  "resource": "incubator",
+  "at": 5574,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 10,
+   "over": 28258,
+   "finish": 15536,
+   "arm_waits": 1,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 6,
+   "over": 16771,
+   "finish": 14810,
+   "seconds": 16.02,
+   "reordered": 21,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 6,
+   "over": 16771,
+   "finish": 14810,
+   "seconds": 3.5,
+   "reordered": 8,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-stag-s1",
+  "resource": "A",
+  "at": 3712,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 3,
+   "over": 1073,
+   "finish": 15658,
+   "arm_waits": 4,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 994,
+   "finish": 14850,
+   "seconds": 0.26,
+   "reordered": 33,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "feasible",
+   "broken": 2,
+   "over": 994,
+   "finish": 14850,
+   "seconds": 10.04,
+   "reordered": 14,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-stag-s1",
+  "resource": "A",
+  "at": 7425,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 4,
+   "over": 1486,
+   "finish": 15723,
+   "arm_waits": 1,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 413,
+   "finish": 15282,
+   "seconds": 0.22,
+   "reordered": 27,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 413,
+   "finish": 15282,
+   "seconds": 0.1,
+   "reordered": 15,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-stag-s1",
+  "resource": "B",
+  "at": 3712,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 3,
+   "over": 1714,
+   "finish": 15698,
+   "arm_waits": 4,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 1123,
+   "finish": 14850,
+   "seconds": 0.23,
+   "reordered": 33,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "feasible",
+   "broken": 2,
+   "over": 1123,
+   "finish": 14850,
+   "seconds": 10.04,
+   "reordered": 20,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-stag-s1",
+  "resource": "B",
+  "at": 7425,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 5,
+   "over": 1620,
+   "finish": 15740,
+   "arm_waits": 2,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 3,
+   "over": 1343,
+   "finish": 15867,
+   "seconds": 0.61,
+   "reordered": 18,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 3,
+   "over": 1343,
+   "finish": 15867,
+   "seconds": 0.23,
+   "reordered": 16,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-stag-s1",
+  "resource": "centrifuge",
+  "at": 3712,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 3,
+   "over": 1651,
+   "finish": 15677,
+   "arm_waits": 5,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 546,
+   "finish": 14850,
+   "seconds": 0.17,
+   "reordered": 26,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 546,
+   "finish": 14850,
+   "seconds": 5.07,
+   "reordered": 17,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-stag-s1",
+  "resource": "centrifuge",
+  "at": 7425,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 4,
+   "over": 2391,
+   "finish": 15960,
+   "arm_waits": 2,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 3,
+   "over": 2211,
+   "finish": 15873,
+   "seconds": 0.72,
+   "reordered": 17,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 3,
+   "over": 2211,
+   "finish": 15873,
+   "seconds": 0.1,
+   "reordered": 16,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-stag-s1",
+  "resource": "counter",
+  "at": 3712,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 0,
+   "over": 0,
+   "finish": 15048,
+   "arm_waits": 4,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 0,
+   "over": 0,
+   "finish": 14850,
+   "seconds": 0.12,
+   "reordered": 12,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 0,
+   "over": 0,
+   "finish": 14850,
+   "seconds": 0.34,
+   "reordered": 3,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-stag-s1",
+  "resource": "counter",
+  "at": 7425,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 5,
+   "over": 1490,
+   "finish": 15714,
+   "arm_waits": 2,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 3,
+   "over": 1265,
+   "finish": 15841,
+   "seconds": 0.36,
+   "reordered": 17,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 3,
+   "over": 1265,
+   "finish": 15841,
+   "seconds": 0.18,
+   "reordered": 16,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-stag-s1",
+  "resource": "liquid_handler",
+  "at": 3712,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 5,
+   "over": 2706,
+   "finish": 16138,
+   "arm_waits": 4,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 2376,
+   "finish": 14850,
+   "seconds": 0.16,
+   "reordered": 37,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 2376,
+   "finish": 14850,
+   "seconds": 2.9,
+   "reordered": 20,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-stag-s1",
+  "resource": "liquid_handler",
+  "at": 7425,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 1,
+   "over": 276,
+   "finish": 15494,
+   "arm_waits": 4,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 0,
+   "over": 0,
+   "finish": 15204,
+   "seconds": 0.16,
+   "reordered": 16,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 0,
+   "over": 0,
+   "finish": 15204,
+   "seconds": 0.13,
+   "reordered": 12,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-stag-s1",
+  "resource": "incubator",
+  "at": 3712,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 5,
+   "over": 11602,
+   "finish": 18398,
+   "arm_waits": 4,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 3,
+   "over": 4837,
+   "finish": 14850,
+   "seconds": 0.28,
+   "reordered": 37,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "feasible",
+   "broken": 3,
+   "over": 4837,
+   "finish": 14850,
+   "seconds": 10.05,
+   "reordered": 39,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-stag-s1",
+  "resource": "incubator",
+  "at": 7425,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 3,
+   "over": 6148,
+   "finish": 17404,
+   "arm_waits": 3,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 2215,
+   "finish": 14850,
+   "seconds": 0.13,
+   "reordered": 18,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 2215,
+   "finish": 14850,
+   "seconds": 0.15,
+   "reordered": 7,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-stag-s2",
+  "resource": "A",
+  "at": 3741,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 5,
+   "over": 2168,
+   "finish": 15799,
+   "arm_waits": 0,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 1578,
+   "finish": 14964,
+   "seconds": 0.24,
+   "reordered": 28,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 1578,
+   "finish": 14964,
+   "seconds": 2.32,
+   "reordered": 18,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-stag-s2",
+  "resource": "A",
+  "at": 7482,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 2,
+   "over": 491,
+   "finish": 15635,
+   "arm_waits": 0,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 320,
+   "finish": 15096,
+   "seconds": 0.18,
+   "reordered": 9,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 320,
+   "finish": 15096,
+   "seconds": 0.07,
+   "reordered": 6,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-stag-s2",
+  "resource": "B",
+  "at": 3741,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 4,
+   "over": 1583,
+   "finish": 15705,
+   "arm_waits": 1,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 596,
+   "finish": 14964,
+   "seconds": 0.36,
+   "reordered": 23,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 596,
+   "finish": 14964,
+   "seconds": 0.32,
+   "reordered": 14,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-stag-s2",
+  "resource": "B",
+  "at": 7482,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 3,
+   "over": 1133,
+   "finish": 15545,
+   "arm_waits": 0,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 0,
+   "over": 0,
+   "finish": 14964,
+   "seconds": 0.12,
+   "reordered": 12,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 0,
+   "over": 0,
+   "finish": 14964,
+   "seconds": 0.21,
+   "reordered": 8,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-stag-s2",
+  "resource": "centrifuge",
+  "at": 3741,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 4,
+   "over": 1499,
+   "finish": 15684,
+   "arm_waits": 2,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 575,
+   "finish": 14964,
+   "seconds": 0.22,
+   "reordered": 37,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 575,
+   "finish": 14964,
+   "seconds": 0.25,
+   "reordered": 11,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-stag-s2",
+  "resource": "centrifuge",
+  "at": 7482,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 3,
+   "over": 3235,
+   "finish": 16145,
+   "arm_waits": 1,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 1357,
+   "finish": 14964,
+   "seconds": 0.08,
+   "reordered": 13,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 1357,
+   "finish": 14964,
+   "seconds": 0.08,
+   "reordered": 13,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-stag-s2",
+  "resource": "counter",
+  "at": 3741,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 1,
+   "over": 500,
+   "finish": 15260,
+   "arm_waits": 1,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 500,
+   "finish": 14964,
+   "seconds": 0.13,
+   "reordered": 34,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 500,
+   "finish": 14964,
+   "seconds": 0.17,
+   "reordered": 5,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-stag-s2",
+  "resource": "counter",
+  "at": 7482,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 3,
+   "over": 1076,
+   "finish": 15526,
+   "arm_waits": 1,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 617,
+   "finish": 14964,
+   "seconds": 0.13,
+   "reordered": 23,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 617,
+   "finish": 14964,
+   "seconds": 0.08,
+   "reordered": 10,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-stag-s2",
+  "resource": "liquid_handler",
+  "at": 3741,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 5,
+   "over": 2092,
+   "finish": 15780,
+   "arm_waits": 1,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 1540,
+   "finish": 14964,
+   "seconds": 0.23,
+   "reordered": 28,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 1540,
+   "finish": 14964,
+   "seconds": 1.75,
+   "reordered": 18,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-stag-s2",
+  "resource": "liquid_handler",
+  "at": 7482,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 2,
+   "over": 453,
+   "finish": 15616,
+   "arm_waits": 1,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 301,
+   "finish": 15077,
+   "seconds": 0.13,
+   "reordered": 13,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 1,
+   "over": 301,
+   "finish": 15077,
+   "seconds": 0.09,
+   "reordered": 6,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-stag-s2",
+  "resource": "incubator",
+  "at": 3741,
+  "fraction": 0.25,
+  "pushed": {
+   "deadlock": false,
+   "broken": 6,
+   "over": 14410,
+   "finish": 18405,
+   "arm_waits": 1,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 5600,
+   "finish": 14964,
+   "seconds": 0.79,
+   "reordered": 36,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "feasible",
+   "broken": 2,
+   "over": 5600,
+   "finish": 14964,
+   "seconds": 10.06,
+   "reordered": 35,
+   "other_rules": []
+  }
+ },
+ {
+  "scenario": "n08-mix-stag-s2",
+  "resource": "incubator",
+  "at": 7482,
+  "fraction": 0.5,
+  "pushed": {
+   "deadlock": false,
+   "broken": 5,
+   "over": 11240,
+   "finish": 18159,
+   "arm_waits": 2,
+   "other_rules": []
+  },
+  "replan": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 4041,
+   "finish": 15682,
+   "seconds": 0.44,
+   "reordered": 18,
+   "other_rules": []
+  },
+  "steady": {
+   "status": "optimal",
+   "broken": 2,
+   "over": 4041,
+   "finish": 15682,
+   "seconds": 0.19,
+   "reordered": 9,
+   "other_rules": []
+  }
+ }
+]

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab Robot Scheduler: plan, check and replan a robot cell</title>
+<meta name="description" content="Two robot arms run six batches of living cells through a cell therapy process. Plan the run with OR-Tools CP-SAT, then break an arm or an instrument and watch it replan.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M1 4h7M4 8h9M2 12h6' stroke='%23257de0' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <p class="name">Lab Robot Scheduler</p>
+    <h1>Two robot arms, six bags of living cells. Break something.</h1>
+    <p class="lead">A plan says which arm moves which batch, where and when. Cells cannot wait long between some steps, so each step has to start within a few minutes of the one before. This plans the run with constraint programming, checks every plan before a robot moves, and replans when an arm or instrument breaks down.</p>
+  </header>
+
+  <section aria-labelledby="plan">
+    <h2 id="plan">Plan a run</h2>
+    <p>Six batches arrive together: four CAR-T runs and two simpler expansions. Arm A works the thaw station and liquid handler, arm B the incubator and fill station. Both reach the centrifuge, the cell counter and a hand-off shelf, so those are where they could collide.</p>
+    <div class="pick" role="group" aria-label="Choose a solver" id="solvers"></div>
+    <figure id="finish" aria-label="Finish time for each solver"></figure>
+    <div class="stats" id="planstats"></div>
+    <p class="sub" id="plannote"></p>
+    <div class="legend" id="legend"></div>
+    <figure id="planchart"></figure>
+    <p class="note">Each colour is one batch, and the number on a step is its batch number. Solid bars are steps running, and the pale wash is a batch waiting inside an instrument, which still takes up room. Arm rows show each move. Hover or tap a bar for details, or focus the chart and use the arrow keys.</p>
+    <details><summary>See the plan as a table</summary><div class="scroll"><table id="plantable"></table></div></details>
+  </section>
+
+  <section aria-labelledby="break">
+    <h2 id="break">Break something</h2>
+    <p>Pick what breaks and when, in the CP-SAT plan above. It stays down for 20 minutes. Anything already under way finishes, except a step inside the instrument that broke, which has to run again after the repair.</p>
+    <div class="pick" role="group" aria-label="What breaks" id="resources"></div>
+    <div class="pick" role="group" aria-label="When it breaks" id="times"></div>
+    <div class="versus">
+      <div>
+        <h3>Push the old plan later</h3>
+        <p class="sub">Same order, same arms, everything as soon as it can. What a controller without a planner does.</p>
+        <div class="stats small" id="pushstats"></div>
+        <figure id="pushchart"></figure>
+        <ul class="late" id="pushlate"></ul>
+      </div>
+      <div>
+        <h3>Replan from here</h3>
+        <p class="sub">CP-SAT keeps what already happened and plans the rest: least late first, with each broken window counting as ten minutes over, then the earliest finish, then as close to the old order as it can.</p>
+        <div class="stats small" id="replanstats"></div>
+        <figure id="replanchart"></figure>
+        <ul class="late" id="replanlate"></ul>
+      </div>
+    </div>
+    <p class="note">Faded bars had already happened when it broke. A red triangle marks a step that started too late after the one before.</p>
+  </section>
+
+  <section aria-labelledby="works">
+    <h2 id="works">Does it work?</h2>
+    <div id="results"></div>
+  </section>
+
+  <section aria-labelledby="limits">
+    <h2 id="limits">What it leaves out</h2>
+    <ul>
+      <li><strong>Where an arm is between moves.</strong> Each move includes the trip from the arm's base, instead of tracking where it last stopped.</li>
+      <li><strong>Collisions are by instrument, not geometry.</strong> Two arms may not be at the same instrument at once. Arms passing each other in mid-air are not modelled.</li>
+      <li><strong>A made-up process.</strong> The steps and times are shaped like a CAR-T run, not taken from one.</li>
+      <li><strong>Size.</strong> Up to 12 batches CP-SAT finds good plans in 30 seconds, but it proves them optimal less often as runs grow.</li>
+    </ul>
+    <p class="links"><a href="https://github.com/hruthik29/LabRobotScheduler">Code and method on GitHub</a></p>
+  </section>
+</main>
+<div id="tip" role="status" hidden></div>
+<script src="app.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,8554 @@
+[
+ {
+  "scenario": "n08-cart-once-s1",
+  "finish_tight": 12386,
+  "finish": 12386,
+  "plan": [
+   {
+    "id": "B07.00",
+    "batch": "B07",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 0,
+    "end": 27,
+    "arm": "A"
+   },
+   {
+    "id": "B07.01",
+    "batch": "B07",
+    "kind": "process",
+    "what": "thaw",
+    "start": 27,
+    "end": 507
+   },
+   {
+    "id": "B07.02",
+    "batch": "B07",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 507,
+    "end": 536,
+    "arm": "A"
+   },
+   {
+    "id": "B01.00",
+    "batch": "B01",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 536,
+    "end": 563,
+    "arm": "A"
+   },
+   {
+    "id": "B07.03",
+    "batch": "B07",
+    "kind": "process",
+    "what": "wash",
+    "start": 536,
+    "end": 1136
+   },
+   {
+    "id": "B01.01",
+    "batch": "B01",
+    "kind": "process",
+    "what": "thaw",
+    "start": 563,
+    "end": 1043
+   },
+   {
+    "id": "B01.02",
+    "batch": "B01",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 1043,
+    "end": 1072,
+    "arm": "A"
+   },
+   {
+    "id": "B08.00",
+    "batch": "B08",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 1072,
+    "end": 1099,
+    "arm": "A"
+   },
+   {
+    "id": "B08.01",
+    "batch": "B08",
+    "kind": "process",
+    "what": "thaw",
+    "start": 1099,
+    "end": 1579
+   },
+   {
+    "id": "B07.04",
+    "batch": "B07",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 1136,
+    "end": 1165,
+    "arm": "B"
+   },
+   {
+    "id": "B07.05",
+    "batch": "B07",
+    "kind": "process",
+    "what": "count",
+    "start": 1165,
+    "end": 1345
+   },
+   {
+    "id": "B01.03",
+    "batch": "B01",
+    "kind": "process",
+    "what": "wash",
+    "start": 1316,
+    "end": 1916
+   },
+   {
+    "id": "B07.06",
+    "batch": "B07",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 1345,
+    "end": 1375,
+    "arm": "A"
+   },
+   {
+    "id": "B07.07",
+    "batch": "B07",
+    "kind": "process",
+    "what": "seed",
+    "start": 1375,
+    "end": 2095
+   },
+   {
+    "id": "B08.02",
+    "batch": "B08",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 1579,
+    "end": 1608,
+    "arm": "A"
+   },
+   {
+    "id": "B03.00",
+    "batch": "B03",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 1608,
+    "end": 1635,
+    "arm": "A"
+   },
+   {
+    "id": "B08.03",
+    "batch": "B08",
+    "kind": "process",
+    "what": "wash",
+    "start": 1608,
+    "end": 2208
+   },
+   {
+    "id": "B03.01",
+    "batch": "B03",
+    "kind": "process",
+    "what": "thaw",
+    "start": 1635,
+    "end": 2115
+   },
+   {
+    "id": "B01.04",
+    "batch": "B01",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 1916,
+    "end": 1945,
+    "arm": "B"
+   },
+   {
+    "id": "B01.05",
+    "batch": "B01",
+    "kind": "process",
+    "what": "count",
+    "start": 1945,
+    "end": 2125
+   },
+   {
+    "id": "B07.08",
+    "batch": "B07",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 2095,
+    "end": 2125,
+    "arm": "A"
+   },
+   {
+    "id": "B01.06",
+    "batch": "B01",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 2125,
+    "end": 2155,
+    "arm": "A"
+   },
+   {
+    "id": "B07.09",
+    "batch": "B07",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 2125,
+    "end": 2155,
+    "arm": "B"
+   },
+   {
+    "id": "B01.07",
+    "batch": "B01",
+    "kind": "process",
+    "what": "seed",
+    "start": 2155,
+    "end": 2875
+   },
+   {
+    "id": "B03.02",
+    "batch": "B03",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 2155,
+    "end": 2184,
+    "arm": "A"
+   },
+   {
+    "id": "B07.10",
+    "batch": "B07",
+    "kind": "process",
+    "what": "incubate",
+    "start": 2155,
+    "end": 5755
+   },
+   {
+    "id": "B06.00",
+    "batch": "B06",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 2184,
+    "end": 2211,
+    "arm": "A"
+   },
+   {
+    "id": "B08.04",
+    "batch": "B08",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 2208,
+    "end": 2237,
+    "arm": "B"
+   },
+   {
+    "id": "B06.01",
+    "batch": "B06",
+    "kind": "process",
+    "what": "thaw",
+    "start": 2211,
+    "end": 2691
+   },
+   {
+    "id": "B03.03",
+    "batch": "B03",
+    "kind": "process",
+    "what": "wash",
+    "start": 2224,
+    "end": 2824
+   },
+   {
+    "id": "B08.05",
+    "batch": "B08",
+    "kind": "process",
+    "what": "count",
+    "start": 2237,
+    "end": 2417
+   },
+   {
+    "id": "B06.02",
+    "batch": "B06",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 2691,
+    "end": 2720,
+    "arm": "A"
+   },
+   {
+    "id": "B04.00",
+    "batch": "B04",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 2720,
+    "end": 2747,
+    "arm": "A"
+   },
+   {
+    "id": "B04.01",
+    "batch": "B04",
+    "kind": "process",
+    "what": "thaw",
+    "start": 2747,
+    "end": 3227
+   },
+   {
+    "id": "B01.08",
+    "batch": "B01",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 2875,
+    "end": 2905,
+    "arm": "A"
+   },
+   {
+    "id": "B08.06",
+    "batch": "B08",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 2905,
+    "end": 2935,
+    "arm": "A"
+   },
+   {
+    "id": "B03.04",
+    "batch": "B03",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 2925,
+    "end": 2954,
+    "arm": "B"
+   },
+   {
+    "id": "B08.07",
+    "batch": "B08",
+    "kind": "process",
+    "what": "seed",
+    "start": 2935,
+    "end": 3655
+   },
+   {
+    "id": "B01.09",
+    "batch": "B01",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 2954,
+    "end": 2984,
+    "arm": "B"
+   },
+   {
+    "id": "B06.03",
+    "batch": "B06",
+    "kind": "process",
+    "what": "wash",
+    "start": 2956,
+    "end": 3556
+   },
+   {
+    "id": "B01.10",
+    "batch": "B01",
+    "kind": "process",
+    "what": "incubate",
+    "start": 2984,
+    "end": 6584
+   },
+   {
+    "id": "B04.02",
+    "batch": "B04",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 3227,
+    "end": 3256,
+    "arm": "A"
+   },
+   {
+    "id": "B05.00",
+    "batch": "B05",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 3256,
+    "end": 3283,
+    "arm": "A"
+   },
+   {
+    "id": "B03.05",
+    "batch": "B03",
+    "kind": "process",
+    "what": "count",
+    "start": 3385,
+    "end": 3565
+   },
+   {
+    "id": "B05.01",
+    "batch": "B05",
+    "kind": "process",
+    "what": "thaw",
+    "start": 3647,
+    "end": 4127
+   },
+   {
+    "id": "B08.08",
+    "batch": "B08",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 3655,
+    "end": 3685,
+    "arm": "A"
+   },
+   {
+    "id": "B03.06",
+    "batch": "B03",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 3685,
+    "end": 3715,
+    "arm": "A"
+   },
+   {
+    "id": "B06.04",
+    "batch": "B06",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 3705,
+    "end": 3734,
+    "arm": "B"
+   },
+   {
+    "id": "B04.03",
+    "batch": "B04",
+    "kind": "process",
+    "what": "wash",
+    "start": 3707,
+    "end": 4307
+   },
+   {
+    "id": "B03.07",
+    "batch": "B03",
+    "kind": "process",
+    "what": "seed",
+    "start": 3715,
+    "end": 4435
+   },
+   {
+    "id": "B08.09",
+    "batch": "B08",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 3734,
+    "end": 3764,
+    "arm": "B"
+   },
+   {
+    "id": "B08.10",
+    "batch": "B08",
+    "kind": "process",
+    "what": "incubate",
+    "start": 3764,
+    "end": 7364
+   },
+   {
+    "id": "B06.05",
+    "batch": "B06",
+    "kind": "process",
+    "what": "count",
+    "start": 4117,
+    "end": 4297
+   },
+   {
+    "id": "B05.02",
+    "batch": "B05",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 4127,
+    "end": 4156,
+    "arm": "A"
+   },
+   {
+    "id": "B02.00",
+    "batch": "B02",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 4156,
+    "end": 4183,
+    "arm": "A"
+   },
+   {
+    "id": "B03.08",
+    "batch": "B03",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 4435,
+    "end": 4465,
+    "arm": "A"
+   },
+   {
+    "id": "B03.09",
+    "batch": "B03",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 4465,
+    "end": 4495,
+    "arm": "B"
+   },
+   {
+    "id": "B02.01",
+    "batch": "B02",
+    "kind": "process",
+    "what": "thaw",
+    "start": 4476,
+    "end": 4956
+   },
+   {
+    "id": "B06.06",
+    "batch": "B06",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 4494,
+    "end": 4524,
+    "arm": "A"
+   },
+   {
+    "id": "B03.10",
+    "batch": "B03",
+    "kind": "process",
+    "what": "incubate",
+    "start": 4495,
+    "end": 8095
+   },
+   {
+    "id": "B04.04",
+    "batch": "B04",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 4524,
+    "end": 4553,
+    "arm": "B"
+   },
+   {
+    "id": "B05.03",
+    "batch": "B05",
+    "kind": "process",
+    "what": "wash",
+    "start": 4607,
+    "end": 5207
+   },
+   {
+    "id": "B06.07",
+    "batch": "B06",
+    "kind": "process",
+    "what": "seed",
+    "start": 4617,
+    "end": 5337
+   },
+   {
+    "id": "B02.02",
+    "batch": "B02",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 4956,
+    "end": 4985,
+    "arm": "A"
+   },
+   {
+    "id": "B04.05",
+    "batch": "B04",
+    "kind": "process",
+    "what": "count",
+    "start": 5004,
+    "end": 5184
+   },
+   {
+    "id": "B06.08",
+    "batch": "B06",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 5337,
+    "end": 5367,
+    "arm": "A"
+   },
+   {
+    "id": "B04.06",
+    "batch": "B04",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 5367,
+    "end": 5397,
+    "arm": "A"
+   },
+   {
+    "id": "B02.03",
+    "batch": "B02",
+    "kind": "process",
+    "what": "wash",
+    "start": 5436,
+    "end": 6036
+   },
+   {
+    "id": "B04.07",
+    "batch": "B04",
+    "kind": "process",
+    "what": "seed",
+    "start": 5446,
+    "end": 6166
+   },
+   {
+    "id": "B07.11",
+    "batch": "B07",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 5755,
+    "end": 5787,
+    "arm": "B"
+   },
+   {
+    "id": "B06.09",
+    "batch": "B06",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 5787,
+    "end": 5817,
+    "arm": "B"
+   },
+   {
+    "id": "B07.12",
+    "batch": "B07",
+    "kind": "process",
+    "what": "sample",
+    "start": 5787,
+    "end": 5967
+   },
+   {
+    "id": "B06.10",
+    "batch": "B06",
+    "kind": "process",
+    "what": "incubate",
+    "start": 5817,
+    "end": 9417
+   },
+   {
+    "id": "B05.04",
+    "batch": "B05",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 5958,
+    "end": 5987,
+    "arm": "A"
+   },
+   {
+    "id": "B07.13",
+    "batch": "B07",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 5967,
+    "end": 5998,
+    "arm": "B"
+   },
+   {
+    "id": "B05.05",
+    "batch": "B05",
+    "kind": "process",
+    "what": "count",
+    "start": 5987,
+    "end": 6167
+   },
+   {
+    "id": "B07.14",
+    "batch": "B07",
+    "kind": "process",
+    "what": "fill",
+    "start": 5998,
+    "end": 6358
+   },
+   {
+    "id": "B04.08",
+    "batch": "B04",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 6166,
+    "end": 6196,
+    "arm": "A"
+   },
+   {
+    "id": "B05.06",
+    "batch": "B05",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 6196,
+    "end": 6226,
+    "arm": "A"
+   },
+   {
+    "id": "B05.07",
+    "batch": "B05",
+    "kind": "process",
+    "what": "seed",
+    "start": 6226,
+    "end": 6946
+   },
+   {
+    "id": "B07.15",
+    "batch": "B07",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 6358,
+    "end": 6384,
+    "arm": "B"
+   },
+   {
+    "id": "B01.11",
+    "batch": "B01",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 6584,
+    "end": 6616,
+    "arm": "B"
+   },
+   {
+    "id": "B01.12",
+    "batch": "B01",
+    "kind": "process",
+    "what": "sample",
+    "start": 6616,
+    "end": 6796
+   },
+   {
+    "id": "B04.09",
+    "batch": "B04",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 6616,
+    "end": 6646,
+    "arm": "B"
+   },
+   {
+    "id": "B04.10",
+    "batch": "B04",
+    "kind": "process",
+    "what": "incubate",
+    "start": 6646,
+    "end": 10246
+   },
+   {
+    "id": "B02.04",
+    "batch": "B02",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 6787,
+    "end": 6816,
+    "arm": "A"
+   },
+   {
+    "id": "B01.13",
+    "batch": "B01",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 6796,
+    "end": 6827,
+    "arm": "B"
+   },
+   {
+    "id": "B02.05",
+    "batch": "B02",
+    "kind": "process",
+    "what": "count",
+    "start": 6816,
+    "end": 6996
+   },
+   {
+    "id": "B01.14",
+    "batch": "B01",
+    "kind": "process",
+    "what": "fill",
+    "start": 6827,
+    "end": 7187
+   },
+   {
+    "id": "B05.08",
+    "batch": "B05",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 6946,
+    "end": 6976,
+    "arm": "A"
+   },
+   {
+    "id": "B02.06",
+    "batch": "B02",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 6996,
+    "end": 7026,
+    "arm": "A"
+   },
+   {
+    "id": "B02.07",
+    "batch": "B02",
+    "kind": "process",
+    "what": "seed",
+    "start": 7026,
+    "end": 7746
+   },
+   {
+    "id": "B01.15",
+    "batch": "B01",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 7187,
+    "end": 7213,
+    "arm": "B"
+   },
+   {
+    "id": "B08.11",
+    "batch": "B08",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 7364,
+    "end": 7396,
+    "arm": "B"
+   },
+   {
+    "id": "B05.09",
+    "batch": "B05",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 7396,
+    "end": 7426,
+    "arm": "B"
+   },
+   {
+    "id": "B08.12",
+    "batch": "B08",
+    "kind": "process",
+    "what": "sample",
+    "start": 7396,
+    "end": 7576
+   },
+   {
+    "id": "B05.10",
+    "batch": "B05",
+    "kind": "process",
+    "what": "incubate",
+    "start": 7426,
+    "end": 11026
+   },
+   {
+    "id": "B08.13",
+    "batch": "B08",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 7576,
+    "end": 7607,
+    "arm": "B"
+   },
+   {
+    "id": "B08.14",
+    "batch": "B08",
+    "kind": "process",
+    "what": "fill",
+    "start": 7607,
+    "end": 7967
+   },
+   {
+    "id": "B02.08",
+    "batch": "B02",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 7746,
+    "end": 7776,
+    "arm": "A"
+   },
+   {
+    "id": "B08.15",
+    "batch": "B08",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 7967,
+    "end": 7993,
+    "arm": "B"
+   },
+   {
+    "id": "B03.11",
+    "batch": "B03",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 8095,
+    "end": 8127,
+    "arm": "B"
+   },
+   {
+    "id": "B02.09",
+    "batch": "B02",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 8127,
+    "end": 8157,
+    "arm": "B"
+   },
+   {
+    "id": "B03.12",
+    "batch": "B03",
+    "kind": "process",
+    "what": "sample",
+    "start": 8127,
+    "end": 8307
+   },
+   {
+    "id": "B02.10",
+    "batch": "B02",
+    "kind": "process",
+    "what": "incubate",
+    "start": 8157,
+    "end": 11757
+   },
+   {
+    "id": "B03.13",
+    "batch": "B03",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 8336,
+    "end": 8367,
+    "arm": "B"
+   },
+   {
+    "id": "B03.14",
+    "batch": "B03",
+    "kind": "process",
+    "what": "fill",
+    "start": 8367,
+    "end": 8727
+   },
+   {
+    "id": "B03.15",
+    "batch": "B03",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 8727,
+    "end": 8753,
+    "arm": "B"
+   },
+   {
+    "id": "B06.11",
+    "batch": "B06",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 9417,
+    "end": 9449,
+    "arm": "B"
+   },
+   {
+    "id": "B06.12",
+    "batch": "B06",
+    "kind": "process",
+    "what": "sample",
+    "start": 9449,
+    "end": 9629
+   },
+   {
+    "id": "B06.13",
+    "batch": "B06",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 9629,
+    "end": 9660,
+    "arm": "B"
+   },
+   {
+    "id": "B06.14",
+    "batch": "B06",
+    "kind": "process",
+    "what": "fill",
+    "start": 9660,
+    "end": 10020
+   },
+   {
+    "id": "B06.15",
+    "batch": "B06",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 10020,
+    "end": 10046,
+    "arm": "B"
+   },
+   {
+    "id": "B04.11",
+    "batch": "B04",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 10246,
+    "end": 10278,
+    "arm": "B"
+   },
+   {
+    "id": "B04.12",
+    "batch": "B04",
+    "kind": "process",
+    "what": "sample",
+    "start": 10278,
+    "end": 10458
+   },
+   {
+    "id": "B04.13",
+    "batch": "B04",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 10458,
+    "end": 10489,
+    "arm": "B"
+   },
+   {
+    "id": "B04.14",
+    "batch": "B04",
+    "kind": "process",
+    "what": "fill",
+    "start": 10489,
+    "end": 10849
+   },
+   {
+    "id": "B04.15",
+    "batch": "B04",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 10849,
+    "end": 10875,
+    "arm": "B"
+   },
+   {
+    "id": "B05.11",
+    "batch": "B05",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 11026,
+    "end": 11058,
+    "arm": "B"
+   },
+   {
+    "id": "B05.12",
+    "batch": "B05",
+    "kind": "process",
+    "what": "sample",
+    "start": 11058,
+    "end": 11238
+   },
+   {
+    "id": "B05.13",
+    "batch": "B05",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 11238,
+    "end": 11269,
+    "arm": "B"
+   },
+   {
+    "id": "B05.14",
+    "batch": "B05",
+    "kind": "process",
+    "what": "fill",
+    "start": 11269,
+    "end": 11629
+   },
+   {
+    "id": "B05.15",
+    "batch": "B05",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 11629,
+    "end": 11655,
+    "arm": "B"
+   },
+   {
+    "id": "B02.11",
+    "batch": "B02",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 11757,
+    "end": 11789,
+    "arm": "B"
+   },
+   {
+    "id": "B02.12",
+    "batch": "B02",
+    "kind": "process",
+    "what": "sample",
+    "start": 11789,
+    "end": 11969
+   },
+   {
+    "id": "B02.13",
+    "batch": "B02",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 11969,
+    "end": 12000,
+    "arm": "B"
+   },
+   {
+    "id": "B02.14",
+    "batch": "B02",
+    "kind": "process",
+    "what": "fill",
+    "start": 12000,
+    "end": 12360
+   },
+   {
+    "id": "B02.15",
+    "batch": "B02",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 12360,
+    "end": 12386,
+    "arm": "B"
+   }
+  ]
+ },
+ {
+  "scenario": "n08-cart-once-s2",
+  "finish_tight": 12386,
+  "finish": 12386,
+  "plan": [
+   {
+    "id": "B08.00",
+    "batch": "B08",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 0,
+    "end": 27,
+    "arm": "A"
+   },
+   {
+    "id": "B08.01",
+    "batch": "B08",
+    "kind": "process",
+    "what": "thaw",
+    "start": 27,
+    "end": 507
+   },
+   {
+    "id": "B08.02",
+    "batch": "B08",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 507,
+    "end": 536,
+    "arm": "A"
+   },
+   {
+    "id": "B02.00",
+    "batch": "B02",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 536,
+    "end": 563,
+    "arm": "A"
+   },
+   {
+    "id": "B08.03",
+    "batch": "B08",
+    "kind": "process",
+    "what": "wash",
+    "start": 536,
+    "end": 1136
+   },
+   {
+    "id": "B02.01",
+    "batch": "B02",
+    "kind": "process",
+    "what": "thaw",
+    "start": 563,
+    "end": 1043
+   },
+   {
+    "id": "B02.02",
+    "batch": "B02",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 1043,
+    "end": 1072,
+    "arm": "A"
+   },
+   {
+    "id": "B02.03",
+    "batch": "B02",
+    "kind": "process",
+    "what": "wash",
+    "start": 1072,
+    "end": 1672
+   },
+   {
+    "id": "B06.00",
+    "batch": "B06",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 1072,
+    "end": 1099,
+    "arm": "A"
+   },
+   {
+    "id": "B06.01",
+    "batch": "B06",
+    "kind": "process",
+    "what": "thaw",
+    "start": 1099,
+    "end": 1579
+   },
+   {
+    "id": "B08.04",
+    "batch": "B08",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 1136,
+    "end": 1165,
+    "arm": "A"
+   },
+   {
+    "id": "B08.05",
+    "batch": "B08",
+    "kind": "process",
+    "what": "count",
+    "start": 1165,
+    "end": 1345
+   },
+   {
+    "id": "B08.06",
+    "batch": "B08",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 1345,
+    "end": 1375,
+    "arm": "A"
+   },
+   {
+    "id": "B08.07",
+    "batch": "B08",
+    "kind": "process",
+    "what": "seed",
+    "start": 1375,
+    "end": 2095
+   },
+   {
+    "id": "B06.02",
+    "batch": "B06",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 1579,
+    "end": 1608,
+    "arm": "A"
+   },
+   {
+    "id": "B03.00",
+    "batch": "B03",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 1608,
+    "end": 1635,
+    "arm": "A"
+   },
+   {
+    "id": "B06.03",
+    "batch": "B06",
+    "kind": "process",
+    "what": "wash",
+    "start": 1608,
+    "end": 2208
+   },
+   {
+    "id": "B03.01",
+    "batch": "B03",
+    "kind": "process",
+    "what": "thaw",
+    "start": 1635,
+    "end": 2115
+   },
+   {
+    "id": "B02.04",
+    "batch": "B02",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 1672,
+    "end": 1701,
+    "arm": "B"
+   },
+   {
+    "id": "B02.05",
+    "batch": "B02",
+    "kind": "process",
+    "what": "count",
+    "start": 1701,
+    "end": 1881
+   },
+   {
+    "id": "B08.08",
+    "batch": "B08",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 2095,
+    "end": 2125,
+    "arm": "A"
+   },
+   {
+    "id": "B02.06",
+    "batch": "B02",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 2125,
+    "end": 2155,
+    "arm": "A"
+   },
+   {
+    "id": "B08.09",
+    "batch": "B08",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 2125,
+    "end": 2155,
+    "arm": "B"
+   },
+   {
+    "id": "B02.07",
+    "batch": "B02",
+    "kind": "process",
+    "what": "seed",
+    "start": 2155,
+    "end": 2875
+   },
+   {
+    "id": "B03.02",
+    "batch": "B03",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 2155,
+    "end": 2184,
+    "arm": "A"
+   },
+   {
+    "id": "B08.10",
+    "batch": "B08",
+    "kind": "process",
+    "what": "incubate",
+    "start": 2155,
+    "end": 5755
+   },
+   {
+    "id": "B03.03",
+    "batch": "B03",
+    "kind": "process",
+    "what": "wash",
+    "start": 2184,
+    "end": 2784
+   },
+   {
+    "id": "B04.00",
+    "batch": "B04",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 2184,
+    "end": 2211,
+    "arm": "A"
+   },
+   {
+    "id": "B06.04",
+    "batch": "B06",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 2208,
+    "end": 2237,
+    "arm": "B"
+   },
+   {
+    "id": "B04.01",
+    "batch": "B04",
+    "kind": "process",
+    "what": "thaw",
+    "start": 2211,
+    "end": 2691
+   },
+   {
+    "id": "B06.05",
+    "batch": "B06",
+    "kind": "process",
+    "what": "count",
+    "start": 2441,
+    "end": 2621
+   },
+   {
+    "id": "B04.02",
+    "batch": "B04",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 2691,
+    "end": 2720,
+    "arm": "A"
+   },
+   {
+    "id": "B05.00",
+    "batch": "B05",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 2720,
+    "end": 2747,
+    "arm": "A"
+   },
+   {
+    "id": "B05.01",
+    "batch": "B05",
+    "kind": "process",
+    "what": "thaw",
+    "start": 2747,
+    "end": 3227
+   },
+   {
+    "id": "B04.03",
+    "batch": "B04",
+    "kind": "process",
+    "what": "wash",
+    "start": 2752,
+    "end": 3352
+   },
+   {
+    "id": "B02.08",
+    "batch": "B02",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 2875,
+    "end": 2905,
+    "arm": "A"
+   },
+   {
+    "id": "B06.06",
+    "batch": "B06",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 2905,
+    "end": 2935,
+    "arm": "A"
+   },
+   {
+    "id": "B03.04",
+    "batch": "B03",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 2925,
+    "end": 2954,
+    "arm": "B"
+   },
+   {
+    "id": "B06.07",
+    "batch": "B06",
+    "kind": "process",
+    "what": "seed",
+    "start": 2935,
+    "end": 3655
+   },
+   {
+    "id": "B02.09",
+    "batch": "B02",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 2954,
+    "end": 2984,
+    "arm": "B"
+   },
+   {
+    "id": "B02.10",
+    "batch": "B02",
+    "kind": "process",
+    "what": "incubate",
+    "start": 2984,
+    "end": 6584
+   },
+   {
+    "id": "B05.02",
+    "batch": "B05",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 3227,
+    "end": 3256,
+    "arm": "A"
+   },
+   {
+    "id": "B05.03",
+    "batch": "B05",
+    "kind": "process",
+    "what": "wash",
+    "start": 3256,
+    "end": 3856
+   },
+   {
+    "id": "B07.00",
+    "batch": "B07",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 3256,
+    "end": 3283,
+    "arm": "A"
+   },
+   {
+    "id": "B03.05",
+    "batch": "B03",
+    "kind": "process",
+    "what": "count",
+    "start": 3305,
+    "end": 3485
+   },
+   {
+    "id": "B07.01",
+    "batch": "B07",
+    "kind": "process",
+    "what": "thaw",
+    "start": 3647,
+    "end": 4127
+   },
+   {
+    "id": "B06.08",
+    "batch": "B06",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 3655,
+    "end": 3685,
+    "arm": "A"
+   },
+   {
+    "id": "B03.06",
+    "batch": "B03",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 3685,
+    "end": 3715,
+    "arm": "A"
+   },
+   {
+    "id": "B04.04",
+    "batch": "B04",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 3705,
+    "end": 3734,
+    "arm": "B"
+   },
+   {
+    "id": "B03.07",
+    "batch": "B03",
+    "kind": "process",
+    "what": "seed",
+    "start": 3715,
+    "end": 4435
+   },
+   {
+    "id": "B06.09",
+    "batch": "B06",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 3734,
+    "end": 3764,
+    "arm": "B"
+   },
+   {
+    "id": "B06.10",
+    "batch": "B06",
+    "kind": "process",
+    "what": "incubate",
+    "start": 3764,
+    "end": 7364
+   },
+   {
+    "id": "B04.05",
+    "batch": "B04",
+    "kind": "process",
+    "what": "count",
+    "start": 3961,
+    "end": 4141
+   },
+   {
+    "id": "B07.02",
+    "batch": "B07",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 4127,
+    "end": 4156,
+    "arm": "A"
+   },
+   {
+    "id": "B01.00",
+    "batch": "B01",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 4156,
+    "end": 4183,
+    "arm": "A"
+   },
+   {
+    "id": "B03.08",
+    "batch": "B03",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 4435,
+    "end": 4465,
+    "arm": "A"
+   },
+   {
+    "id": "B03.09",
+    "batch": "B03",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 4465,
+    "end": 4495,
+    "arm": "B"
+   },
+   {
+    "id": "B01.01",
+    "batch": "B01",
+    "kind": "process",
+    "what": "thaw",
+    "start": 4476,
+    "end": 4956
+   },
+   {
+    "id": "B04.06",
+    "batch": "B04",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 4494,
+    "end": 4524,
+    "arm": "A"
+   },
+   {
+    "id": "B03.10",
+    "batch": "B03",
+    "kind": "process",
+    "what": "incubate",
+    "start": 4495,
+    "end": 8095
+   },
+   {
+    "id": "B05.04",
+    "batch": "B05",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 4524,
+    "end": 4553,
+    "arm": "A"
+   },
+   {
+    "id": "B05.05",
+    "batch": "B05",
+    "kind": "process",
+    "what": "count",
+    "start": 4553,
+    "end": 4733
+   },
+   {
+    "id": "B07.03",
+    "batch": "B07",
+    "kind": "process",
+    "what": "wash",
+    "start": 4607,
+    "end": 5207
+   },
+   {
+    "id": "B04.07",
+    "batch": "B04",
+    "kind": "process",
+    "what": "seed",
+    "start": 4617,
+    "end": 5337
+   },
+   {
+    "id": "B01.02",
+    "batch": "B01",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 4956,
+    "end": 4985,
+    "arm": "A"
+   },
+   {
+    "id": "B04.08",
+    "batch": "B04",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 5337,
+    "end": 5367,
+    "arm": "A"
+   },
+   {
+    "id": "B05.06",
+    "batch": "B05",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 5367,
+    "end": 5397,
+    "arm": "A"
+   },
+   {
+    "id": "B01.03",
+    "batch": "B01",
+    "kind": "process",
+    "what": "wash",
+    "start": 5436,
+    "end": 6036
+   },
+   {
+    "id": "B05.07",
+    "batch": "B05",
+    "kind": "process",
+    "what": "seed",
+    "start": 5446,
+    "end": 6166
+   },
+   {
+    "id": "B08.11",
+    "batch": "B08",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 5755,
+    "end": 5787,
+    "arm": "B"
+   },
+   {
+    "id": "B04.09",
+    "batch": "B04",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 5787,
+    "end": 5817,
+    "arm": "B"
+   },
+   {
+    "id": "B08.12",
+    "batch": "B08",
+    "kind": "process",
+    "what": "sample",
+    "start": 5787,
+    "end": 5967
+   },
+   {
+    "id": "B04.10",
+    "batch": "B04",
+    "kind": "process",
+    "what": "incubate",
+    "start": 5817,
+    "end": 9417
+   },
+   {
+    "id": "B07.04",
+    "batch": "B07",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 5958,
+    "end": 5987,
+    "arm": "A"
+   },
+   {
+    "id": "B08.13",
+    "batch": "B08",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 5967,
+    "end": 5998,
+    "arm": "B"
+   },
+   {
+    "id": "B07.05",
+    "batch": "B07",
+    "kind": "process",
+    "what": "count",
+    "start": 5987,
+    "end": 6167
+   },
+   {
+    "id": "B08.14",
+    "batch": "B08",
+    "kind": "process",
+    "what": "fill",
+    "start": 5998,
+    "end": 6358
+   },
+   {
+    "id": "B05.08",
+    "batch": "B05",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 6166,
+    "end": 6196,
+    "arm": "A"
+   },
+   {
+    "id": "B07.06",
+    "batch": "B07",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 6196,
+    "end": 6226,
+    "arm": "A"
+   },
+   {
+    "id": "B07.07",
+    "batch": "B07",
+    "kind": "process",
+    "what": "seed",
+    "start": 6226,
+    "end": 6946
+   },
+   {
+    "id": "B08.15",
+    "batch": "B08",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 6358,
+    "end": 6384,
+    "arm": "B"
+   },
+   {
+    "id": "B02.11",
+    "batch": "B02",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 6584,
+    "end": 6616,
+    "arm": "B"
+   },
+   {
+    "id": "B02.12",
+    "batch": "B02",
+    "kind": "process",
+    "what": "sample",
+    "start": 6616,
+    "end": 6796
+   },
+   {
+    "id": "B05.09",
+    "batch": "B05",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 6616,
+    "end": 6646,
+    "arm": "B"
+   },
+   {
+    "id": "B05.10",
+    "batch": "B05",
+    "kind": "process",
+    "what": "incubate",
+    "start": 6646,
+    "end": 10246
+   },
+   {
+    "id": "B01.04",
+    "batch": "B01",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 6787,
+    "end": 6816,
+    "arm": "A"
+   },
+   {
+    "id": "B02.13",
+    "batch": "B02",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 6796,
+    "end": 6827,
+    "arm": "B"
+   },
+   {
+    "id": "B01.05",
+    "batch": "B01",
+    "kind": "process",
+    "what": "count",
+    "start": 6816,
+    "end": 6996
+   },
+   {
+    "id": "B02.14",
+    "batch": "B02",
+    "kind": "process",
+    "what": "fill",
+    "start": 6827,
+    "end": 7187
+   },
+   {
+    "id": "B07.08",
+    "batch": "B07",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 6946,
+    "end": 6976,
+    "arm": "A"
+   },
+   {
+    "id": "B01.06",
+    "batch": "B01",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 6996,
+    "end": 7026,
+    "arm": "A"
+   },
+   {
+    "id": "B01.07",
+    "batch": "B01",
+    "kind": "process",
+    "what": "seed",
+    "start": 7026,
+    "end": 7746
+   },
+   {
+    "id": "B02.15",
+    "batch": "B02",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 7187,
+    "end": 7213,
+    "arm": "B"
+   },
+   {
+    "id": "B06.11",
+    "batch": "B06",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 7364,
+    "end": 7396,
+    "arm": "B"
+   },
+   {
+    "id": "B06.12",
+    "batch": "B06",
+    "kind": "process",
+    "what": "sample",
+    "start": 7396,
+    "end": 7576
+   },
+   {
+    "id": "B07.09",
+    "batch": "B07",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 7396,
+    "end": 7426,
+    "arm": "B"
+   },
+   {
+    "id": "B07.10",
+    "batch": "B07",
+    "kind": "process",
+    "what": "incubate",
+    "start": 7426,
+    "end": 11026
+   },
+   {
+    "id": "B06.13",
+    "batch": "B06",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 7576,
+    "end": 7607,
+    "arm": "B"
+   },
+   {
+    "id": "B06.14",
+    "batch": "B06",
+    "kind": "process",
+    "what": "fill",
+    "start": 7607,
+    "end": 7967
+   },
+   {
+    "id": "B01.08",
+    "batch": "B01",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 7746,
+    "end": 7776,
+    "arm": "A"
+   },
+   {
+    "id": "B06.15",
+    "batch": "B06",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 7967,
+    "end": 7993,
+    "arm": "B"
+   },
+   {
+    "id": "B03.11",
+    "batch": "B03",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 8095,
+    "end": 8127,
+    "arm": "B"
+   },
+   {
+    "id": "B01.09",
+    "batch": "B01",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 8127,
+    "end": 8157,
+    "arm": "B"
+   },
+   {
+    "id": "B03.12",
+    "batch": "B03",
+    "kind": "process",
+    "what": "sample",
+    "start": 8156,
+    "end": 8336
+   },
+   {
+    "id": "B01.10",
+    "batch": "B01",
+    "kind": "process",
+    "what": "incubate",
+    "start": 8157,
+    "end": 11757
+   },
+   {
+    "id": "B03.13",
+    "batch": "B03",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 8336,
+    "end": 8367,
+    "arm": "B"
+   },
+   {
+    "id": "B03.14",
+    "batch": "B03",
+    "kind": "process",
+    "what": "fill",
+    "start": 8367,
+    "end": 8727
+   },
+   {
+    "id": "B03.15",
+    "batch": "B03",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 8727,
+    "end": 8753,
+    "arm": "B"
+   },
+   {
+    "id": "B04.11",
+    "batch": "B04",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 9417,
+    "end": 9449,
+    "arm": "B"
+   },
+   {
+    "id": "B04.12",
+    "batch": "B04",
+    "kind": "process",
+    "what": "sample",
+    "start": 9449,
+    "end": 9629
+   },
+   {
+    "id": "B04.13",
+    "batch": "B04",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 9629,
+    "end": 9660,
+    "arm": "B"
+   },
+   {
+    "id": "B04.14",
+    "batch": "B04",
+    "kind": "process",
+    "what": "fill",
+    "start": 9660,
+    "end": 10020
+   },
+   {
+    "id": "B04.15",
+    "batch": "B04",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 10020,
+    "end": 10046,
+    "arm": "B"
+   },
+   {
+    "id": "B05.11",
+    "batch": "B05",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 10246,
+    "end": 10278,
+    "arm": "B"
+   },
+   {
+    "id": "B05.12",
+    "batch": "B05",
+    "kind": "process",
+    "what": "sample",
+    "start": 10278,
+    "end": 10458
+   },
+   {
+    "id": "B05.13",
+    "batch": "B05",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 10458,
+    "end": 10489,
+    "arm": "B"
+   },
+   {
+    "id": "B05.14",
+    "batch": "B05",
+    "kind": "process",
+    "what": "fill",
+    "start": 10489,
+    "end": 10849
+   },
+   {
+    "id": "B05.15",
+    "batch": "B05",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 10849,
+    "end": 10875,
+    "arm": "B"
+   },
+   {
+    "id": "B07.11",
+    "batch": "B07",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 11026,
+    "end": 11058,
+    "arm": "B"
+   },
+   {
+    "id": "B07.12",
+    "batch": "B07",
+    "kind": "process",
+    "what": "sample",
+    "start": 11058,
+    "end": 11238
+   },
+   {
+    "id": "B07.13",
+    "batch": "B07",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 11238,
+    "end": 11269,
+    "arm": "B"
+   },
+   {
+    "id": "B07.14",
+    "batch": "B07",
+    "kind": "process",
+    "what": "fill",
+    "start": 11269,
+    "end": 11629
+   },
+   {
+    "id": "B07.15",
+    "batch": "B07",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 11629,
+    "end": 11655,
+    "arm": "B"
+   },
+   {
+    "id": "B01.11",
+    "batch": "B01",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 11757,
+    "end": 11789,
+    "arm": "B"
+   },
+   {
+    "id": "B01.12",
+    "batch": "B01",
+    "kind": "process",
+    "what": "sample",
+    "start": 11789,
+    "end": 11969
+   },
+   {
+    "id": "B01.13",
+    "batch": "B01",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 11969,
+    "end": 12000,
+    "arm": "B"
+   },
+   {
+    "id": "B01.14",
+    "batch": "B01",
+    "kind": "process",
+    "what": "fill",
+    "start": 12000,
+    "end": 12360
+   },
+   {
+    "id": "B01.15",
+    "batch": "B01",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 12360,
+    "end": 12386,
+    "arm": "B"
+   }
+  ]
+ },
+ {
+  "scenario": "n08-cart-stag-s1",
+  "finish_tight": 14874,
+  "finish": 14874,
+  "plan": [
+   {
+    "id": "B01.00",
+    "batch": "B01",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 0,
+    "end": 27,
+    "arm": "A"
+   },
+   {
+    "id": "B01.01",
+    "batch": "B01",
+    "kind": "process",
+    "what": "thaw",
+    "start": 27,
+    "end": 507
+   },
+   {
+    "id": "B01.02",
+    "batch": "B01",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 507,
+    "end": 536,
+    "arm": "A"
+   },
+   {
+    "id": "B01.03",
+    "batch": "B01",
+    "kind": "process",
+    "what": "wash",
+    "start": 536,
+    "end": 1136
+   },
+   {
+    "id": "B02.00",
+    "batch": "B02",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 978,
+    "end": 1005,
+    "arm": "A"
+   },
+   {
+    "id": "B02.01",
+    "batch": "B02",
+    "kind": "process",
+    "what": "thaw",
+    "start": 1005,
+    "end": 1485
+   },
+   {
+    "id": "B01.04",
+    "batch": "B01",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 1136,
+    "end": 1165,
+    "arm": "B"
+   },
+   {
+    "id": "B01.05",
+    "batch": "B01",
+    "kind": "process",
+    "what": "count",
+    "start": 1165,
+    "end": 1345
+   },
+   {
+    "id": "B01.06",
+    "batch": "B01",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 1345,
+    "end": 1375,
+    "arm": "A"
+   },
+   {
+    "id": "B01.07",
+    "batch": "B01",
+    "kind": "process",
+    "what": "seed",
+    "start": 1375,
+    "end": 2095
+   },
+   {
+    "id": "B02.02",
+    "batch": "B02",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 1485,
+    "end": 1514,
+    "arm": "A"
+   },
+   {
+    "id": "B02.03",
+    "batch": "B02",
+    "kind": "process",
+    "what": "wash",
+    "start": 1514,
+    "end": 2114
+   },
+   {
+    "id": "B01.08",
+    "batch": "B01",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 2095,
+    "end": 2125,
+    "arm": "A"
+   },
+   {
+    "id": "B02.04",
+    "batch": "B02",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 2114,
+    "end": 2143,
+    "arm": "B"
+   },
+   {
+    "id": "B01.09",
+    "batch": "B01",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 2143,
+    "end": 2173,
+    "arm": "B"
+   },
+   {
+    "id": "B02.05",
+    "batch": "B02",
+    "kind": "process",
+    "what": "count",
+    "start": 2143,
+    "end": 2323
+   },
+   {
+    "id": "B01.10",
+    "batch": "B01",
+    "kind": "process",
+    "what": "incubate",
+    "start": 2173,
+    "end": 5773
+   },
+   {
+    "id": "B02.06",
+    "batch": "B02",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 2323,
+    "end": 2353,
+    "arm": "A"
+   },
+   {
+    "id": "B02.07",
+    "batch": "B02",
+    "kind": "process",
+    "what": "seed",
+    "start": 2353,
+    "end": 3073
+   },
+   {
+    "id": "B03.00",
+    "batch": "B03",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 2610,
+    "end": 2637,
+    "arm": "A"
+   },
+   {
+    "id": "B03.01",
+    "batch": "B03",
+    "kind": "process",
+    "what": "thaw",
+    "start": 2637,
+    "end": 3117
+   },
+   {
+    "id": "B02.08",
+    "batch": "B02",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 3073,
+    "end": 3103,
+    "arm": "A"
+   },
+   {
+    "id": "B02.09",
+    "batch": "B02",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 3103,
+    "end": 3133,
+    "arm": "B"
+   },
+   {
+    "id": "B03.02",
+    "batch": "B03",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 3117,
+    "end": 3146,
+    "arm": "A"
+   },
+   {
+    "id": "B02.10",
+    "batch": "B02",
+    "kind": "process",
+    "what": "incubate",
+    "start": 3133,
+    "end": 6733
+   },
+   {
+    "id": "B03.03",
+    "batch": "B03",
+    "kind": "process",
+    "what": "wash",
+    "start": 3146,
+    "end": 3746
+   },
+   {
+    "id": "B03.04",
+    "batch": "B03",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 3746,
+    "end": 3775,
+    "arm": "B"
+   },
+   {
+    "id": "B04.00",
+    "batch": "B04",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 3756,
+    "end": 3783,
+    "arm": "A"
+   },
+   {
+    "id": "B03.05",
+    "batch": "B03",
+    "kind": "process",
+    "what": "count",
+    "start": 3775,
+    "end": 3955
+   },
+   {
+    "id": "B04.01",
+    "batch": "B04",
+    "kind": "process",
+    "what": "thaw",
+    "start": 3783,
+    "end": 4263
+   },
+   {
+    "id": "B03.06",
+    "batch": "B03",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 3955,
+    "end": 3985,
+    "arm": "A"
+   },
+   {
+    "id": "B03.07",
+    "batch": "B03",
+    "kind": "process",
+    "what": "seed",
+    "start": 3985,
+    "end": 4705
+   },
+   {
+    "id": "B04.02",
+    "batch": "B04",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 4263,
+    "end": 4292,
+    "arm": "A"
+   },
+   {
+    "id": "B04.03",
+    "batch": "B04",
+    "kind": "process",
+    "what": "wash",
+    "start": 4292,
+    "end": 4892
+   },
+   {
+    "id": "B05.00",
+    "batch": "B05",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 4656,
+    "end": 4683,
+    "arm": "A"
+   },
+   {
+    "id": "B05.01",
+    "batch": "B05",
+    "kind": "process",
+    "what": "thaw",
+    "start": 4683,
+    "end": 5163
+   },
+   {
+    "id": "B03.08",
+    "batch": "B03",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 4705,
+    "end": 4735,
+    "arm": "A"
+   },
+   {
+    "id": "B03.09",
+    "batch": "B03",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 4735,
+    "end": 4765,
+    "arm": "B"
+   },
+   {
+    "id": "B03.10",
+    "batch": "B03",
+    "kind": "process",
+    "what": "incubate",
+    "start": 4765,
+    "end": 8365
+   },
+   {
+    "id": "B04.04",
+    "batch": "B04",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 4892,
+    "end": 4921,
+    "arm": "B"
+   },
+   {
+    "id": "B04.05",
+    "batch": "B04",
+    "kind": "process",
+    "what": "count",
+    "start": 4921,
+    "end": 5101
+   },
+   {
+    "id": "B04.06",
+    "batch": "B04",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 5101,
+    "end": 5131,
+    "arm": "A"
+   },
+   {
+    "id": "B04.07",
+    "batch": "B04",
+    "kind": "process",
+    "what": "seed",
+    "start": 5131,
+    "end": 5851
+   },
+   {
+    "id": "B05.02",
+    "batch": "B05",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 5163,
+    "end": 5192,
+    "arm": "A"
+   },
+   {
+    "id": "B05.03",
+    "batch": "B05",
+    "kind": "process",
+    "what": "wash",
+    "start": 5192,
+    "end": 5792
+   },
+   {
+    "id": "B01.11",
+    "batch": "B01",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 5773,
+    "end": 5805,
+    "arm": "B"
+   },
+   {
+    "id": "B01.12",
+    "batch": "B01",
+    "kind": "process",
+    "what": "sample",
+    "start": 5805,
+    "end": 5985
+   },
+   {
+    "id": "B04.08",
+    "batch": "B04",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 5851,
+    "end": 5881,
+    "arm": "A"
+   },
+   {
+    "id": "B04.09",
+    "batch": "B04",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 5881,
+    "end": 5911,
+    "arm": "B"
+   },
+   {
+    "id": "B04.10",
+    "batch": "B04",
+    "kind": "process",
+    "what": "incubate",
+    "start": 5911,
+    "end": 9511
+   },
+   {
+    "id": "B01.13",
+    "batch": "B01",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 5985,
+    "end": 6016,
+    "arm": "B"
+   },
+   {
+    "id": "B06.00",
+    "batch": "B06",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 6000,
+    "end": 6027,
+    "arm": "A"
+   },
+   {
+    "id": "B01.14",
+    "batch": "B01",
+    "kind": "process",
+    "what": "fill",
+    "start": 6016,
+    "end": 6376
+   },
+   {
+    "id": "B05.04",
+    "batch": "B05",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 6016,
+    "end": 6045,
+    "arm": "B"
+   },
+   {
+    "id": "B06.01",
+    "batch": "B06",
+    "kind": "process",
+    "what": "thaw",
+    "start": 6027,
+    "end": 6507
+   },
+   {
+    "id": "B05.05",
+    "batch": "B05",
+    "kind": "process",
+    "what": "count",
+    "start": 6045,
+    "end": 6225
+   },
+   {
+    "id": "B05.06",
+    "batch": "B05",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 6225,
+    "end": 6255,
+    "arm": "A"
+   },
+   {
+    "id": "B05.07",
+    "batch": "B05",
+    "kind": "process",
+    "what": "seed",
+    "start": 6255,
+    "end": 6975
+   },
+   {
+    "id": "B01.15",
+    "batch": "B01",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 6376,
+    "end": 6402,
+    "arm": "B"
+   },
+   {
+    "id": "B06.02",
+    "batch": "B06",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 6507,
+    "end": 6536,
+    "arm": "A"
+   },
+   {
+    "id": "B06.03",
+    "batch": "B06",
+    "kind": "process",
+    "what": "wash",
+    "start": 6536,
+    "end": 7136
+   },
+   {
+    "id": "B02.11",
+    "batch": "B02",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 6733,
+    "end": 6765,
+    "arm": "B"
+   },
+   {
+    "id": "B02.12",
+    "batch": "B02",
+    "kind": "process",
+    "what": "sample",
+    "start": 6765,
+    "end": 6945
+   },
+   {
+    "id": "B02.13",
+    "batch": "B02",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 6945,
+    "end": 6976,
+    "arm": "B"
+   },
+   {
+    "id": "B05.08",
+    "batch": "B05",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 6975,
+    "end": 7005,
+    "arm": "A"
+   },
+   {
+    "id": "B02.14",
+    "batch": "B02",
+    "kind": "process",
+    "what": "fill",
+    "start": 6976,
+    "end": 7336
+   },
+   {
+    "id": "B05.09",
+    "batch": "B05",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 7005,
+    "end": 7035,
+    "arm": "B"
+   },
+   {
+    "id": "B05.10",
+    "batch": "B05",
+    "kind": "process",
+    "what": "incubate",
+    "start": 7035,
+    "end": 10635
+   },
+   {
+    "id": "B06.04",
+    "batch": "B06",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 7136,
+    "end": 7165,
+    "arm": "B"
+   },
+   {
+    "id": "B06.05",
+    "batch": "B06",
+    "kind": "process",
+    "what": "count",
+    "start": 7165,
+    "end": 7345
+   },
+   {
+    "id": "B07.00",
+    "batch": "B07",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 7170,
+    "end": 7197,
+    "arm": "A"
+   },
+   {
+    "id": "B07.01",
+    "batch": "B07",
+    "kind": "process",
+    "what": "thaw",
+    "start": 7197,
+    "end": 7677
+   },
+   {
+    "id": "B02.15",
+    "batch": "B02",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 7336,
+    "end": 7362,
+    "arm": "B"
+   },
+   {
+    "id": "B06.06",
+    "batch": "B06",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 7345,
+    "end": 7375,
+    "arm": "A"
+   },
+   {
+    "id": "B06.07",
+    "batch": "B06",
+    "kind": "process",
+    "what": "seed",
+    "start": 7375,
+    "end": 8095
+   },
+   {
+    "id": "B07.02",
+    "batch": "B07",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 7677,
+    "end": 7706,
+    "arm": "A"
+   },
+   {
+    "id": "B07.03",
+    "batch": "B07",
+    "kind": "process",
+    "what": "wash",
+    "start": 7706,
+    "end": 8306
+   },
+   {
+    "id": "B06.08",
+    "batch": "B06",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 8095,
+    "end": 8125,
+    "arm": "A"
+   },
+   {
+    "id": "B06.09",
+    "batch": "B06",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 8125,
+    "end": 8155,
+    "arm": "B"
+   },
+   {
+    "id": "B06.10",
+    "batch": "B06",
+    "kind": "process",
+    "what": "incubate",
+    "start": 8155,
+    "end": 11755
+   },
+   {
+    "id": "B07.04",
+    "batch": "B07",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 8306,
+    "end": 8335,
+    "arm": "B"
+   },
+   {
+    "id": "B07.05",
+    "batch": "B07",
+    "kind": "process",
+    "what": "count",
+    "start": 8335,
+    "end": 8515
+   },
+   {
+    "id": "B08.00",
+    "batch": "B08",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 8490,
+    "end": 8517,
+    "arm": "A"
+   },
+   {
+    "id": "B03.11",
+    "batch": "B03",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 8505,
+    "end": 8537,
+    "arm": "B"
+   },
+   {
+    "id": "B07.06",
+    "batch": "B07",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 8517,
+    "end": 8547,
+    "arm": "A"
+   },
+   {
+    "id": "B08.01",
+    "batch": "B08",
+    "kind": "process",
+    "what": "thaw",
+    "start": 8517,
+    "end": 8997
+   },
+   {
+    "id": "B03.12",
+    "batch": "B03",
+    "kind": "process",
+    "what": "sample",
+    "start": 8537,
+    "end": 8717
+   },
+   {
+    "id": "B07.07",
+    "batch": "B07",
+    "kind": "process",
+    "what": "seed",
+    "start": 8547,
+    "end": 9267
+   },
+   {
+    "id": "B03.13",
+    "batch": "B03",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 8717,
+    "end": 8748,
+    "arm": "B"
+   },
+   {
+    "id": "B03.14",
+    "batch": "B03",
+    "kind": "process",
+    "what": "fill",
+    "start": 8748,
+    "end": 9108
+   },
+   {
+    "id": "B08.02",
+    "batch": "B08",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 8997,
+    "end": 9026,
+    "arm": "A"
+   },
+   {
+    "id": "B08.03",
+    "batch": "B08",
+    "kind": "process",
+    "what": "wash",
+    "start": 9026,
+    "end": 9626
+   },
+   {
+    "id": "B03.15",
+    "batch": "B03",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 9108,
+    "end": 9134,
+    "arm": "B"
+   },
+   {
+    "id": "B07.08",
+    "batch": "B07",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 9267,
+    "end": 9297,
+    "arm": "A"
+   },
+   {
+    "id": "B07.09",
+    "batch": "B07",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 9297,
+    "end": 9327,
+    "arm": "B"
+   },
+   {
+    "id": "B07.10",
+    "batch": "B07",
+    "kind": "process",
+    "what": "incubate",
+    "start": 9327,
+    "end": 12927
+   },
+   {
+    "id": "B08.04",
+    "batch": "B08",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 9626,
+    "end": 9655,
+    "arm": "B"
+   },
+   {
+    "id": "B08.05",
+    "batch": "B08",
+    "kind": "process",
+    "what": "count",
+    "start": 9655,
+    "end": 9835
+   },
+   {
+    "id": "B04.11",
+    "batch": "B04",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 9823,
+    "end": 9855,
+    "arm": "B"
+   },
+   {
+    "id": "B08.06",
+    "batch": "B08",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 9835,
+    "end": 9865,
+    "arm": "A"
+   },
+   {
+    "id": "B04.12",
+    "batch": "B04",
+    "kind": "process",
+    "what": "sample",
+    "start": 9855,
+    "end": 10035
+   },
+   {
+    "id": "B08.07",
+    "batch": "B08",
+    "kind": "process",
+    "what": "seed",
+    "start": 9865,
+    "end": 10585
+   },
+   {
+    "id": "B04.13",
+    "batch": "B04",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 10035,
+    "end": 10066,
+    "arm": "B"
+   },
+   {
+    "id": "B04.14",
+    "batch": "B04",
+    "kind": "process",
+    "what": "fill",
+    "start": 10066,
+    "end": 10426
+   },
+   {
+    "id": "B04.15",
+    "batch": "B04",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 10426,
+    "end": 10452,
+    "arm": "B"
+   },
+   {
+    "id": "B08.08",
+    "batch": "B08",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 10585,
+    "end": 10615,
+    "arm": "A"
+   },
+   {
+    "id": "B08.09",
+    "batch": "B08",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 10615,
+    "end": 10645,
+    "arm": "B"
+   },
+   {
+    "id": "B05.11",
+    "batch": "B05",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 10645,
+    "end": 10677,
+    "arm": "B"
+   },
+   {
+    "id": "B08.10",
+    "batch": "B08",
+    "kind": "process",
+    "what": "incubate",
+    "start": 10645,
+    "end": 14245
+   },
+   {
+    "id": "B05.12",
+    "batch": "B05",
+    "kind": "process",
+    "what": "sample",
+    "start": 10677,
+    "end": 10857
+   },
+   {
+    "id": "B05.13",
+    "batch": "B05",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 10857,
+    "end": 10888,
+    "arm": "B"
+   },
+   {
+    "id": "B05.14",
+    "batch": "B05",
+    "kind": "process",
+    "what": "fill",
+    "start": 10888,
+    "end": 11248
+   },
+   {
+    "id": "B05.15",
+    "batch": "B05",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 11248,
+    "end": 11274,
+    "arm": "B"
+   },
+   {
+    "id": "B06.11",
+    "batch": "B06",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 11755,
+    "end": 11787,
+    "arm": "B"
+   },
+   {
+    "id": "B06.12",
+    "batch": "B06",
+    "kind": "process",
+    "what": "sample",
+    "start": 11787,
+    "end": 11967
+   },
+   {
+    "id": "B06.13",
+    "batch": "B06",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 11967,
+    "end": 11998,
+    "arm": "B"
+   },
+   {
+    "id": "B06.14",
+    "batch": "B06",
+    "kind": "process",
+    "what": "fill",
+    "start": 11998,
+    "end": 12358
+   },
+   {
+    "id": "B06.15",
+    "batch": "B06",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 12358,
+    "end": 12384,
+    "arm": "B"
+   },
+   {
+    "id": "B07.11",
+    "batch": "B07",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 12927,
+    "end": 12959,
+    "arm": "B"
+   },
+   {
+    "id": "B07.12",
+    "batch": "B07",
+    "kind": "process",
+    "what": "sample",
+    "start": 12959,
+    "end": 13139
+   },
+   {
+    "id": "B07.13",
+    "batch": "B07",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 13139,
+    "end": 13170,
+    "arm": "B"
+   },
+   {
+    "id": "B07.14",
+    "batch": "B07",
+    "kind": "process",
+    "what": "fill",
+    "start": 13170,
+    "end": 13530
+   },
+   {
+    "id": "B07.15",
+    "batch": "B07",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 13530,
+    "end": 13556,
+    "arm": "B"
+   },
+   {
+    "id": "B08.11",
+    "batch": "B08",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 14245,
+    "end": 14277,
+    "arm": "B"
+   },
+   {
+    "id": "B08.12",
+    "batch": "B08",
+    "kind": "process",
+    "what": "sample",
+    "start": 14277,
+    "end": 14457
+   },
+   {
+    "id": "B08.13",
+    "batch": "B08",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 14457,
+    "end": 14488,
+    "arm": "B"
+   },
+   {
+    "id": "B08.14",
+    "batch": "B08",
+    "kind": "process",
+    "what": "fill",
+    "start": 14488,
+    "end": 14848
+   },
+   {
+    "id": "B08.15",
+    "batch": "B08",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 14848,
+    "end": 14874,
+    "arm": "B"
+   }
+  ]
+ },
+ {
+  "scenario": "n08-cart-stag-s2",
+  "finish_tight": 14886,
+  "finish": 14886,
+  "plan": [
+   {
+    "id": "B01.00",
+    "batch": "B01",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 0,
+    "end": 27,
+    "arm": "A"
+   },
+   {
+    "id": "B01.01",
+    "batch": "B01",
+    "kind": "process",
+    "what": "thaw",
+    "start": 27,
+    "end": 507
+   },
+   {
+    "id": "B01.02",
+    "batch": "B01",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 507,
+    "end": 536,
+    "arm": "A"
+   },
+   {
+    "id": "B01.03",
+    "batch": "B01",
+    "kind": "process",
+    "what": "wash",
+    "start": 536,
+    "end": 1136
+   },
+   {
+    "id": "B01.04",
+    "batch": "B01",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 1136,
+    "end": 1165,
+    "arm": "A"
+   },
+   {
+    "id": "B01.05",
+    "batch": "B01",
+    "kind": "process",
+    "what": "count",
+    "start": 1165,
+    "end": 1345
+   },
+   {
+    "id": "B01.06",
+    "batch": "B01",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 1345,
+    "end": 1375,
+    "arm": "A"
+   },
+   {
+    "id": "B01.07",
+    "batch": "B01",
+    "kind": "process",
+    "what": "seed",
+    "start": 1375,
+    "end": 2095
+   },
+   {
+    "id": "B02.00",
+    "batch": "B02",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 1476,
+    "end": 1503,
+    "arm": "A"
+   },
+   {
+    "id": "B02.01",
+    "batch": "B02",
+    "kind": "process",
+    "what": "thaw",
+    "start": 1503,
+    "end": 1983
+   },
+   {
+    "id": "B02.02",
+    "batch": "B02",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 1983,
+    "end": 2012,
+    "arm": "A"
+   },
+   {
+    "id": "B02.03",
+    "batch": "B02",
+    "kind": "process",
+    "what": "wash",
+    "start": 2012,
+    "end": 2612
+   },
+   {
+    "id": "B01.08",
+    "batch": "B01",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 2095,
+    "end": 2125,
+    "arm": "A"
+   },
+   {
+    "id": "B01.09",
+    "batch": "B01",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 2125,
+    "end": 2155,
+    "arm": "B"
+   },
+   {
+    "id": "B01.10",
+    "batch": "B01",
+    "kind": "process",
+    "what": "incubate",
+    "start": 2155,
+    "end": 5755
+   },
+   {
+    "id": "B02.04",
+    "batch": "B02",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 2612,
+    "end": 2641,
+    "arm": "A"
+   },
+   {
+    "id": "B02.05",
+    "batch": "B02",
+    "kind": "process",
+    "what": "count",
+    "start": 2641,
+    "end": 2821
+   },
+   {
+    "id": "B03.00",
+    "batch": "B03",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 2670,
+    "end": 2697,
+    "arm": "A"
+   },
+   {
+    "id": "B03.01",
+    "batch": "B03",
+    "kind": "process",
+    "what": "thaw",
+    "start": 2697,
+    "end": 3177
+   },
+   {
+    "id": "B02.06",
+    "batch": "B02",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 2821,
+    "end": 2851,
+    "arm": "A"
+   },
+   {
+    "id": "B02.07",
+    "batch": "B02",
+    "kind": "process",
+    "what": "seed",
+    "start": 2851,
+    "end": 3571
+   },
+   {
+    "id": "B03.02",
+    "batch": "B03",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 3177,
+    "end": 3206,
+    "arm": "A"
+   },
+   {
+    "id": "B03.03",
+    "batch": "B03",
+    "kind": "process",
+    "what": "wash",
+    "start": 3206,
+    "end": 3806
+   },
+   {
+    "id": "B04.00",
+    "batch": "B04",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 3336,
+    "end": 3363,
+    "arm": "A"
+   },
+   {
+    "id": "B04.01",
+    "batch": "B04",
+    "kind": "process",
+    "what": "thaw",
+    "start": 3363,
+    "end": 3843
+   },
+   {
+    "id": "B02.08",
+    "batch": "B02",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 3571,
+    "end": 3601,
+    "arm": "A"
+   },
+   {
+    "id": "B02.09",
+    "batch": "B02",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 3601,
+    "end": 3631,
+    "arm": "B"
+   },
+   {
+    "id": "B02.10",
+    "batch": "B02",
+    "kind": "process",
+    "what": "incubate",
+    "start": 3631,
+    "end": 7231
+   },
+   {
+    "id": "B03.04",
+    "batch": "B03",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 3806,
+    "end": 3835,
+    "arm": "A"
+   },
+   {
+    "id": "B03.05",
+    "batch": "B03",
+    "kind": "process",
+    "what": "count",
+    "start": 3835,
+    "end": 4015
+   },
+   {
+    "id": "B04.02",
+    "batch": "B04",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 3843,
+    "end": 3872,
+    "arm": "A"
+   },
+   {
+    "id": "B04.03",
+    "batch": "B04",
+    "kind": "process",
+    "what": "wash",
+    "start": 3872,
+    "end": 4472
+   },
+   {
+    "id": "B03.06",
+    "batch": "B03",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 4015,
+    "end": 4045,
+    "arm": "A"
+   },
+   {
+    "id": "B03.07",
+    "batch": "B03",
+    "kind": "process",
+    "what": "seed",
+    "start": 4045,
+    "end": 4765
+   },
+   {
+    "id": "B04.04",
+    "batch": "B04",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 4472,
+    "end": 4501,
+    "arm": "A"
+   },
+   {
+    "id": "B04.05",
+    "batch": "B04",
+    "kind": "process",
+    "what": "count",
+    "start": 4501,
+    "end": 4681
+   },
+   {
+    "id": "B05.00",
+    "batch": "B05",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 4548,
+    "end": 4575,
+    "arm": "A"
+   },
+   {
+    "id": "B05.01",
+    "batch": "B05",
+    "kind": "process",
+    "what": "thaw",
+    "start": 4575,
+    "end": 5055
+   },
+   {
+    "id": "B03.08",
+    "batch": "B03",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 4765,
+    "end": 4795,
+    "arm": "A"
+   },
+   {
+    "id": "B03.09",
+    "batch": "B03",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 4795,
+    "end": 4825,
+    "arm": "B"
+   },
+   {
+    "id": "B04.06",
+    "batch": "B04",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 4795,
+    "end": 4825,
+    "arm": "A"
+   },
+   {
+    "id": "B03.10",
+    "batch": "B03",
+    "kind": "process",
+    "what": "incubate",
+    "start": 4825,
+    "end": 8425
+   },
+   {
+    "id": "B04.07",
+    "batch": "B04",
+    "kind": "process",
+    "what": "seed",
+    "start": 4825,
+    "end": 5545
+   },
+   {
+    "id": "B05.02",
+    "batch": "B05",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 5055,
+    "end": 5084,
+    "arm": "A"
+   },
+   {
+    "id": "B05.03",
+    "batch": "B05",
+    "kind": "process",
+    "what": "wash",
+    "start": 5084,
+    "end": 5684
+   },
+   {
+    "id": "B04.08",
+    "batch": "B04",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 5545,
+    "end": 5575,
+    "arm": "A"
+   },
+   {
+    "id": "B04.09",
+    "batch": "B04",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 5575,
+    "end": 5605,
+    "arm": "B"
+   },
+   {
+    "id": "B04.10",
+    "batch": "B04",
+    "kind": "process",
+    "what": "incubate",
+    "start": 5605,
+    "end": 9205
+   },
+   {
+    "id": "B05.04",
+    "batch": "B05",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 5684,
+    "end": 5713,
+    "arm": "A"
+   },
+   {
+    "id": "B05.05",
+    "batch": "B05",
+    "kind": "process",
+    "what": "count",
+    "start": 5713,
+    "end": 5893
+   },
+   {
+    "id": "B01.11",
+    "batch": "B01",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 5893,
+    "end": 5925,
+    "arm": "B"
+   },
+   {
+    "id": "B05.06",
+    "batch": "B05",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 5893,
+    "end": 5923,
+    "arm": "A"
+   },
+   {
+    "id": "B05.07",
+    "batch": "B05",
+    "kind": "process",
+    "what": "seed",
+    "start": 5923,
+    "end": 6643
+   },
+   {
+    "id": "B01.12",
+    "batch": "B01",
+    "kind": "process",
+    "what": "sample",
+    "start": 5925,
+    "end": 6105
+   },
+   {
+    "id": "B01.13",
+    "batch": "B01",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 6105,
+    "end": 6136,
+    "arm": "B"
+   },
+   {
+    "id": "B01.14",
+    "batch": "B01",
+    "kind": "process",
+    "what": "fill",
+    "start": 6136,
+    "end": 6496
+   },
+   {
+    "id": "B06.00",
+    "batch": "B06",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 6204,
+    "end": 6231,
+    "arm": "A"
+   },
+   {
+    "id": "B06.01",
+    "batch": "B06",
+    "kind": "process",
+    "what": "thaw",
+    "start": 6231,
+    "end": 6711
+   },
+   {
+    "id": "B01.15",
+    "batch": "B01",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 6496,
+    "end": 6522,
+    "arm": "B"
+   },
+   {
+    "id": "B05.08",
+    "batch": "B05",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 6643,
+    "end": 6673,
+    "arm": "A"
+   },
+   {
+    "id": "B05.09",
+    "batch": "B05",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 6673,
+    "end": 6703,
+    "arm": "B"
+   },
+   {
+    "id": "B05.10",
+    "batch": "B05",
+    "kind": "process",
+    "what": "incubate",
+    "start": 6703,
+    "end": 10303
+   },
+   {
+    "id": "B06.02",
+    "batch": "B06",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 6711,
+    "end": 6740,
+    "arm": "A"
+   },
+   {
+    "id": "B06.03",
+    "batch": "B06",
+    "kind": "process",
+    "what": "wash",
+    "start": 6740,
+    "end": 7340
+   },
+   {
+    "id": "B02.11",
+    "batch": "B02",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 7231,
+    "end": 7263,
+    "arm": "B"
+   },
+   {
+    "id": "B02.12",
+    "batch": "B02",
+    "kind": "process",
+    "what": "sample",
+    "start": 7263,
+    "end": 7443
+   },
+   {
+    "id": "B07.00",
+    "batch": "B07",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 7344,
+    "end": 7371,
+    "arm": "A"
+   },
+   {
+    "id": "B07.01",
+    "batch": "B07",
+    "kind": "process",
+    "what": "thaw",
+    "start": 7371,
+    "end": 7851
+   },
+   {
+    "id": "B02.13",
+    "batch": "B02",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 7443,
+    "end": 7474,
+    "arm": "B"
+   },
+   {
+    "id": "B06.04",
+    "batch": "B06",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 7443,
+    "end": 7472,
+    "arm": "A"
+   },
+   {
+    "id": "B06.05",
+    "batch": "B06",
+    "kind": "process",
+    "what": "count",
+    "start": 7472,
+    "end": 7652
+   },
+   {
+    "id": "B02.14",
+    "batch": "B02",
+    "kind": "process",
+    "what": "fill",
+    "start": 7474,
+    "end": 7834
+   },
+   {
+    "id": "B06.06",
+    "batch": "B06",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 7652,
+    "end": 7682,
+    "arm": "A"
+   },
+   {
+    "id": "B06.07",
+    "batch": "B06",
+    "kind": "process",
+    "what": "seed",
+    "start": 7682,
+    "end": 8402
+   },
+   {
+    "id": "B02.15",
+    "batch": "B02",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 7834,
+    "end": 7860,
+    "arm": "B"
+   },
+   {
+    "id": "B07.02",
+    "batch": "B07",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 7851,
+    "end": 7880,
+    "arm": "A"
+   },
+   {
+    "id": "B07.03",
+    "batch": "B07",
+    "kind": "process",
+    "what": "wash",
+    "start": 7880,
+    "end": 8480
+   },
+   {
+    "id": "B06.08",
+    "batch": "B06",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 8402,
+    "end": 8432,
+    "arm": "A"
+   },
+   {
+    "id": "B03.11",
+    "batch": "B03",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 8425,
+    "end": 8457,
+    "arm": "B"
+   },
+   {
+    "id": "B03.12",
+    "batch": "B03",
+    "kind": "process",
+    "what": "sample",
+    "start": 8457,
+    "end": 8637
+   },
+   {
+    "id": "B06.09",
+    "batch": "B06",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 8457,
+    "end": 8487,
+    "arm": "B"
+   },
+   {
+    "id": "B06.10",
+    "batch": "B06",
+    "kind": "process",
+    "what": "incubate",
+    "start": 8487,
+    "end": 12087
+   },
+   {
+    "id": "B08.00",
+    "batch": "B08",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 8502,
+    "end": 8529,
+    "arm": "A"
+   },
+   {
+    "id": "B08.01",
+    "batch": "B08",
+    "kind": "process",
+    "what": "thaw",
+    "start": 8529,
+    "end": 9009
+   },
+   {
+    "id": "B03.13",
+    "batch": "B03",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 8637,
+    "end": 8668,
+    "arm": "B"
+   },
+   {
+    "id": "B07.04",
+    "batch": "B07",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 8637,
+    "end": 8666,
+    "arm": "A"
+   },
+   {
+    "id": "B07.05",
+    "batch": "B07",
+    "kind": "process",
+    "what": "count",
+    "start": 8666,
+    "end": 8846
+   },
+   {
+    "id": "B03.14",
+    "batch": "B03",
+    "kind": "process",
+    "what": "fill",
+    "start": 8668,
+    "end": 9028
+   },
+   {
+    "id": "B07.06",
+    "batch": "B07",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 8846,
+    "end": 8876,
+    "arm": "A"
+   },
+   {
+    "id": "B07.07",
+    "batch": "B07",
+    "kind": "process",
+    "what": "seed",
+    "start": 8876,
+    "end": 9596
+   },
+   {
+    "id": "B08.02",
+    "batch": "B08",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 9009,
+    "end": 9038,
+    "arm": "A"
+   },
+   {
+    "id": "B03.15",
+    "batch": "B03",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 9028,
+    "end": 9054,
+    "arm": "B"
+   },
+   {
+    "id": "B08.03",
+    "batch": "B08",
+    "kind": "process",
+    "what": "wash",
+    "start": 9038,
+    "end": 9638
+   },
+   {
+    "id": "B04.11",
+    "batch": "B04",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 9205,
+    "end": 9237,
+    "arm": "B"
+   },
+   {
+    "id": "B04.12",
+    "batch": "B04",
+    "kind": "process",
+    "what": "sample",
+    "start": 9237,
+    "end": 9417
+   },
+   {
+    "id": "B04.13",
+    "batch": "B04",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 9417,
+    "end": 9448,
+    "arm": "B"
+   },
+   {
+    "id": "B04.14",
+    "batch": "B04",
+    "kind": "process",
+    "what": "fill",
+    "start": 9448,
+    "end": 9808
+   },
+   {
+    "id": "B07.08",
+    "batch": "B07",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 9596,
+    "end": 9626,
+    "arm": "A"
+   },
+   {
+    "id": "B07.09",
+    "batch": "B07",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 9626,
+    "end": 9656,
+    "arm": "B"
+   },
+   {
+    "id": "B08.04",
+    "batch": "B08",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 9638,
+    "end": 9667,
+    "arm": "A"
+   },
+   {
+    "id": "B07.10",
+    "batch": "B07",
+    "kind": "process",
+    "what": "incubate",
+    "start": 9656,
+    "end": 13256
+   },
+   {
+    "id": "B08.05",
+    "batch": "B08",
+    "kind": "process",
+    "what": "count",
+    "start": 9667,
+    "end": 9847
+   },
+   {
+    "id": "B04.15",
+    "batch": "B04",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 9808,
+    "end": 9834,
+    "arm": "B"
+   },
+   {
+    "id": "B08.06",
+    "batch": "B08",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 9847,
+    "end": 9877,
+    "arm": "A"
+   },
+   {
+    "id": "B08.07",
+    "batch": "B08",
+    "kind": "process",
+    "what": "seed",
+    "start": 9877,
+    "end": 10597
+   },
+   {
+    "id": "B05.11",
+    "batch": "B05",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 10303,
+    "end": 10335,
+    "arm": "B"
+   },
+   {
+    "id": "B05.12",
+    "batch": "B05",
+    "kind": "process",
+    "what": "sample",
+    "start": 10335,
+    "end": 10515
+   },
+   {
+    "id": "B05.13",
+    "batch": "B05",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 10515,
+    "end": 10546,
+    "arm": "B"
+   },
+   {
+    "id": "B05.14",
+    "batch": "B05",
+    "kind": "process",
+    "what": "fill",
+    "start": 10546,
+    "end": 10906
+   },
+   {
+    "id": "B08.08",
+    "batch": "B08",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 10597,
+    "end": 10627,
+    "arm": "A"
+   },
+   {
+    "id": "B08.09",
+    "batch": "B08",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 10627,
+    "end": 10657,
+    "arm": "B"
+   },
+   {
+    "id": "B08.10",
+    "batch": "B08",
+    "kind": "process",
+    "what": "incubate",
+    "start": 10657,
+    "end": 14257
+   },
+   {
+    "id": "B05.15",
+    "batch": "B05",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 10906,
+    "end": 10932,
+    "arm": "B"
+   },
+   {
+    "id": "B06.11",
+    "batch": "B06",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 12087,
+    "end": 12119,
+    "arm": "B"
+   },
+   {
+    "id": "B06.12",
+    "batch": "B06",
+    "kind": "process",
+    "what": "sample",
+    "start": 12119,
+    "end": 12299
+   },
+   {
+    "id": "B06.13",
+    "batch": "B06",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 12299,
+    "end": 12330,
+    "arm": "B"
+   },
+   {
+    "id": "B06.14",
+    "batch": "B06",
+    "kind": "process",
+    "what": "fill",
+    "start": 12330,
+    "end": 12690
+   },
+   {
+    "id": "B06.15",
+    "batch": "B06",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 12690,
+    "end": 12716,
+    "arm": "B"
+   },
+   {
+    "id": "B07.11",
+    "batch": "B07",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 13256,
+    "end": 13288,
+    "arm": "B"
+   },
+   {
+    "id": "B07.12",
+    "batch": "B07",
+    "kind": "process",
+    "what": "sample",
+    "start": 13288,
+    "end": 13468
+   },
+   {
+    "id": "B07.13",
+    "batch": "B07",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 13468,
+    "end": 13499,
+    "arm": "B"
+   },
+   {
+    "id": "B07.14",
+    "batch": "B07",
+    "kind": "process",
+    "what": "fill",
+    "start": 13499,
+    "end": 13859
+   },
+   {
+    "id": "B07.15",
+    "batch": "B07",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 13859,
+    "end": 13885,
+    "arm": "B"
+   },
+   {
+    "id": "B08.11",
+    "batch": "B08",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 14257,
+    "end": 14289,
+    "arm": "B"
+   },
+   {
+    "id": "B08.12",
+    "batch": "B08",
+    "kind": "process",
+    "what": "sample",
+    "start": 14289,
+    "end": 14469
+   },
+   {
+    "id": "B08.13",
+    "batch": "B08",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 14469,
+    "end": 14500,
+    "arm": "B"
+   },
+   {
+    "id": "B08.14",
+    "batch": "B08",
+    "kind": "process",
+    "what": "fill",
+    "start": 14500,
+    "end": 14860
+   },
+   {
+    "id": "B08.15",
+    "batch": "B08",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 14860,
+    "end": 14886,
+    "arm": "B"
+   }
+  ]
+ },
+ {
+  "scenario": "n08-mix-once-s1",
+  "finish_tight": 10631,
+  "finish": 10631,
+  "plan": [
+   {
+    "id": "B01.00",
+    "batch": "B01",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 0,
+    "end": 27,
+    "arm": "A"
+   },
+   {
+    "id": "B01.01",
+    "batch": "B01",
+    "kind": "process",
+    "what": "thaw",
+    "start": 27,
+    "end": 507
+   },
+   {
+    "id": "B01.02",
+    "batch": "B01",
+    "kind": "move",
+    "what": "thaw -> liquid_handler",
+    "start": 507,
+    "end": 536,
+    "arm": "A"
+   },
+   {
+    "id": "B01.03",
+    "batch": "B01",
+    "kind": "process",
+    "what": "seed",
+    "start": 536,
+    "end": 1016
+   },
+   {
+    "id": "B04.00",
+    "batch": "B04",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 539,
+    "end": 566,
+    "arm": "A"
+   },
+   {
+    "id": "B04.01",
+    "batch": "B04",
+    "kind": "process",
+    "what": "thaw",
+    "start": 566,
+    "end": 1046
+   },
+   {
+    "id": "B01.04",
+    "batch": "B01",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 1016,
+    "end": 1046,
+    "arm": "A"
+   },
+   {
+    "id": "B01.05",
+    "batch": "B01",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 1046,
+    "end": 1076,
+    "arm": "B"
+   },
+   {
+    "id": "B04.02",
+    "batch": "B04",
+    "kind": "move",
+    "what": "thaw -> liquid_handler",
+    "start": 1046,
+    "end": 1075,
+    "arm": "A"
+   },
+   {
+    "id": "B02.00",
+    "batch": "B02",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 1075,
+    "end": 1102,
+    "arm": "A"
+   },
+   {
+    "id": "B04.03",
+    "batch": "B04",
+    "kind": "process",
+    "what": "seed",
+    "start": 1075,
+    "end": 1555
+   },
+   {
+    "id": "B01.06",
+    "batch": "B01",
+    "kind": "process",
+    "what": "incubate",
+    "start": 1076,
+    "end": 3776
+   },
+   {
+    "id": "B02.01",
+    "batch": "B02",
+    "kind": "process",
+    "what": "thaw",
+    "start": 1102,
+    "end": 1582
+   },
+   {
+    "id": "B02.02",
+    "batch": "B02",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 1582,
+    "end": 1611,
+    "arm": "A"
+   },
+   {
+    "id": "B02.03",
+    "batch": "B02",
+    "kind": "process",
+    "what": "wash",
+    "start": 1611,
+    "end": 2211
+   },
+   {
+    "id": "B05.00",
+    "batch": "B05",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 1611,
+    "end": 1638,
+    "arm": "A"
+   },
+   {
+    "id": "B04.04",
+    "batch": "B04",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 1638,
+    "end": 1668,
+    "arm": "A"
+   },
+   {
+    "id": "B05.01",
+    "batch": "B05",
+    "kind": "process",
+    "what": "thaw",
+    "start": 1638,
+    "end": 2118
+   },
+   {
+    "id": "B04.05",
+    "batch": "B04",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 1668,
+    "end": 1698,
+    "arm": "B"
+   },
+   {
+    "id": "B04.06",
+    "batch": "B04",
+    "kind": "process",
+    "what": "incubate",
+    "start": 1698,
+    "end": 4398
+   },
+   {
+    "id": "B05.02",
+    "batch": "B05",
+    "kind": "move",
+    "what": "thaw -> liquid_handler",
+    "start": 2118,
+    "end": 2147,
+    "arm": "A"
+   },
+   {
+    "id": "B03.00",
+    "batch": "B03",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 2147,
+    "end": 2174,
+    "arm": "A"
+   },
+   {
+    "id": "B05.03",
+    "batch": "B05",
+    "kind": "process",
+    "what": "seed",
+    "start": 2147,
+    "end": 2627
+   },
+   {
+    "id": "B03.01",
+    "batch": "B03",
+    "kind": "process",
+    "what": "thaw",
+    "start": 2174,
+    "end": 2654
+   },
+   {
+    "id": "B02.04",
+    "batch": "B02",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 2211,
+    "end": 2240,
+    "arm": "B"
+   },
+   {
+    "id": "B02.05",
+    "batch": "B02",
+    "kind": "process",
+    "what": "count",
+    "start": 2322,
+    "end": 2502
+   },
+   {
+    "id": "B05.04",
+    "batch": "B05",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 2627,
+    "end": 2657,
+    "arm": "A"
+   },
+   {
+    "id": "B03.02",
+    "batch": "B03",
+    "kind": "move",
+    "what": "thaw -> liquid_handler",
+    "start": 2657,
+    "end": 2686,
+    "arm": "A"
+   },
+   {
+    "id": "B05.05",
+    "batch": "B05",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 2657,
+    "end": 2687,
+    "arm": "B"
+   },
+   {
+    "id": "B03.03",
+    "batch": "B03",
+    "kind": "process",
+    "what": "seed",
+    "start": 2686,
+    "end": 3166
+   },
+   {
+    "id": "B07.00",
+    "batch": "B07",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 2686,
+    "end": 2713,
+    "arm": "A"
+   },
+   {
+    "id": "B05.06",
+    "batch": "B05",
+    "kind": "process",
+    "what": "incubate",
+    "start": 2687,
+    "end": 5387
+   },
+   {
+    "id": "B07.01",
+    "batch": "B07",
+    "kind": "process",
+    "what": "thaw",
+    "start": 2713,
+    "end": 3193
+   },
+   {
+    "id": "B07.02",
+    "batch": "B07",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 3193,
+    "end": 3222,
+    "arm": "A"
+   },
+   {
+    "id": "B03.04",
+    "batch": "B03",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 3222,
+    "end": 3252,
+    "arm": "A"
+   },
+   {
+    "id": "B07.03",
+    "batch": "B07",
+    "kind": "process",
+    "what": "wash",
+    "start": 3222,
+    "end": 3822
+   },
+   {
+    "id": "B02.06",
+    "batch": "B02",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 3252,
+    "end": 3282,
+    "arm": "A"
+   },
+   {
+    "id": "B03.05",
+    "batch": "B03",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 3252,
+    "end": 3282,
+    "arm": "B"
+   },
+   {
+    "id": "B02.07",
+    "batch": "B02",
+    "kind": "process",
+    "what": "seed",
+    "start": 3282,
+    "end": 4002
+   },
+   {
+    "id": "B03.06",
+    "batch": "B03",
+    "kind": "process",
+    "what": "incubate",
+    "start": 3282,
+    "end": 5982
+   },
+   {
+    "id": "B08.00",
+    "batch": "B08",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 3285,
+    "end": 3312,
+    "arm": "A"
+   },
+   {
+    "id": "B08.01",
+    "batch": "B08",
+    "kind": "process",
+    "what": "thaw",
+    "start": 3315,
+    "end": 3795
+   },
+   {
+    "id": "B01.07",
+    "batch": "B01",
+    "kind": "move",
+    "what": "incubator -> centrifuge",
+    "start": 3776,
+    "end": 3807,
+    "arm": "B"
+   },
+   {
+    "id": "B01.08",
+    "batch": "B01",
+    "kind": "process",
+    "what": "wash",
+    "start": 3807,
+    "end": 4407
+   },
+   {
+    "id": "B08.02",
+    "batch": "B08",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 3814,
+    "end": 3843,
+    "arm": "A"
+   },
+   {
+    "id": "B07.04",
+    "batch": "B07",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 3822,
+    "end": 3851,
+    "arm": "B"
+   },
+   {
+    "id": "B06.00",
+    "batch": "B06",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 3843,
+    "end": 3870,
+    "arm": "A"
+   },
+   {
+    "id": "B08.03",
+    "batch": "B08",
+    "kind": "process",
+    "what": "wash",
+    "start": 3843,
+    "end": 4443
+   },
+   {
+    "id": "B07.05",
+    "batch": "B07",
+    "kind": "process",
+    "what": "count",
+    "start": 3852,
+    "end": 4032
+   },
+   {
+    "id": "B06.01",
+    "batch": "B06",
+    "kind": "process",
+    "what": "thaw",
+    "start": 3870,
+    "end": 4350
+   },
+   {
+    "id": "B02.08",
+    "batch": "B02",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 4002,
+    "end": 4032,
+    "arm": "A"
+   },
+   {
+    "id": "B07.06",
+    "batch": "B07",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 4032,
+    "end": 4062,
+    "arm": "A"
+   },
+   {
+    "id": "B07.07",
+    "batch": "B07",
+    "kind": "process",
+    "what": "seed",
+    "start": 4062,
+    "end": 4782
+   },
+   {
+    "id": "B02.09",
+    "batch": "B02",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 4248,
+    "end": 4278,
+    "arm": "B"
+   },
+   {
+    "id": "B02.10",
+    "batch": "B02",
+    "kind": "process",
+    "what": "incubate",
+    "start": 4278,
+    "end": 7878
+   },
+   {
+    "id": "B06.02",
+    "batch": "B06",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 4437,
+    "end": 4466,
+    "arm": "A"
+   },
+   {
+    "id": "B08.04",
+    "batch": "B08",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 4446,
+    "end": 4475,
+    "arm": "B"
+   },
+   {
+    "id": "B06.03",
+    "batch": "B06",
+    "kind": "process",
+    "what": "wash",
+    "start": 4466,
+    "end": 5066
+   },
+   {
+    "id": "B08.05",
+    "batch": "B08",
+    "kind": "process",
+    "what": "count",
+    "start": 4475,
+    "end": 4655
+   },
+   {
+    "id": "B07.08",
+    "batch": "B07",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 4782,
+    "end": 4812,
+    "arm": "A"
+   },
+   {
+    "id": "B01.09",
+    "batch": "B01",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 4803,
+    "end": 4832,
+    "arm": "B"
+   },
+   {
+    "id": "B08.06",
+    "batch": "B08",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 4812,
+    "end": 4842,
+    "arm": "A"
+   },
+   {
+    "id": "B01.10",
+    "batch": "B01",
+    "kind": "process",
+    "what": "count",
+    "start": 4832,
+    "end": 5012
+   },
+   {
+    "id": "B04.07",
+    "batch": "B04",
+    "kind": "move",
+    "what": "incubator -> centrifuge",
+    "start": 4832,
+    "end": 4863,
+    "arm": "B"
+   },
+   {
+    "id": "B08.07",
+    "batch": "B08",
+    "kind": "process",
+    "what": "seed",
+    "start": 4842,
+    "end": 5562
+   },
+   {
+    "id": "B04.08",
+    "batch": "B04",
+    "kind": "process",
+    "what": "wash",
+    "start": 4863,
+    "end": 5463
+   },
+   {
+    "id": "B07.09",
+    "batch": "B07",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 4863,
+    "end": 4893,
+    "arm": "B"
+   },
+   {
+    "id": "B07.10",
+    "batch": "B07",
+    "kind": "process",
+    "what": "incubate",
+    "start": 4893,
+    "end": 8493
+   },
+   {
+    "id": "B01.11",
+    "batch": "B01",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 5012,
+    "end": 5043,
+    "arm": "B"
+   },
+   {
+    "id": "B01.12",
+    "batch": "B01",
+    "kind": "process",
+    "what": "fill",
+    "start": 5043,
+    "end": 5403
+   },
+   {
+    "id": "B06.04",
+    "batch": "B06",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 5066,
+    "end": 5095,
+    "arm": "B"
+   },
+   {
+    "id": "B06.05",
+    "batch": "B06",
+    "kind": "process",
+    "what": "count",
+    "start": 5095,
+    "end": 5275
+   },
+   {
+    "id": "B01.13",
+    "batch": "B01",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 5403,
+    "end": 5429,
+    "arm": "B"
+   },
+   {
+    "id": "B05.07",
+    "batch": "B05",
+    "kind": "move",
+    "what": "incubator -> centrifuge",
+    "start": 5446,
+    "end": 5477,
+    "arm": "B"
+   },
+   {
+    "id": "B05.08",
+    "batch": "B05",
+    "kind": "process",
+    "what": "wash",
+    "start": 5477,
+    "end": 6077
+   },
+   {
+    "id": "B08.08",
+    "batch": "B08",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 5562,
+    "end": 5592,
+    "arm": "A"
+   },
+   {
+    "id": "B06.06",
+    "batch": "B06",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 5592,
+    "end": 5622,
+    "arm": "A"
+   },
+   {
+    "id": "B08.09",
+    "batch": "B08",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 5593,
+    "end": 5623,
+    "arm": "B"
+   },
+   {
+    "id": "B04.09",
+    "batch": "B04",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 5622,
+    "end": 5651,
+    "arm": "A"
+   },
+   {
+    "id": "B06.07",
+    "batch": "B06",
+    "kind": "process",
+    "what": "seed",
+    "start": 5622,
+    "end": 6342
+   },
+   {
+    "id": "B08.10",
+    "batch": "B08",
+    "kind": "process",
+    "what": "incubate",
+    "start": 5623,
+    "end": 9223
+   },
+   {
+    "id": "B04.10",
+    "batch": "B04",
+    "kind": "process",
+    "what": "count",
+    "start": 5651,
+    "end": 5831
+   },
+   {
+    "id": "B04.11",
+    "batch": "B04",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 5831,
+    "end": 5862,
+    "arm": "B"
+   },
+   {
+    "id": "B04.12",
+    "batch": "B04",
+    "kind": "process",
+    "what": "fill",
+    "start": 5862,
+    "end": 6222
+   },
+   {
+    "id": "B03.07",
+    "batch": "B03",
+    "kind": "move",
+    "what": "incubator -> centrifuge",
+    "start": 5982,
+    "end": 6013,
+    "arm": "B"
+   },
+   {
+    "id": "B03.08",
+    "batch": "B03",
+    "kind": "process",
+    "what": "wash",
+    "start": 6013,
+    "end": 6613
+   },
+   {
+    "id": "B05.09",
+    "batch": "B05",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 6111,
+    "end": 6140,
+    "arm": "A"
+   },
+   {
+    "id": "B05.10",
+    "batch": "B05",
+    "kind": "process",
+    "what": "count",
+    "start": 6140,
+    "end": 6320
+   },
+   {
+    "id": "B04.13",
+    "batch": "B04",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 6222,
+    "end": 6248,
+    "arm": "B"
+   },
+   {
+    "id": "B05.11",
+    "batch": "B05",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 6320,
+    "end": 6351,
+    "arm": "B"
+   },
+   {
+    "id": "B06.08",
+    "batch": "B06",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 6342,
+    "end": 6372,
+    "arm": "A"
+   },
+   {
+    "id": "B05.12",
+    "batch": "B05",
+    "kind": "process",
+    "what": "fill",
+    "start": 6351,
+    "end": 6711
+   },
+   {
+    "id": "B06.09",
+    "batch": "B06",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 6372,
+    "end": 6402,
+    "arm": "B"
+   },
+   {
+    "id": "B06.10",
+    "batch": "B06",
+    "kind": "process",
+    "what": "incubate",
+    "start": 6402,
+    "end": 10002
+   },
+   {
+    "id": "B03.09",
+    "batch": "B03",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 6613,
+    "end": 6642,
+    "arm": "B"
+   },
+   {
+    "id": "B03.10",
+    "batch": "B03",
+    "kind": "process",
+    "what": "count",
+    "start": 6642,
+    "end": 6822
+   },
+   {
+    "id": "B05.13",
+    "batch": "B05",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 6711,
+    "end": 6737,
+    "arm": "B"
+   },
+   {
+    "id": "B03.11",
+    "batch": "B03",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 6822,
+    "end": 6853,
+    "arm": "B"
+   },
+   {
+    "id": "B03.12",
+    "batch": "B03",
+    "kind": "process",
+    "what": "fill",
+    "start": 6853,
+    "end": 7213
+   },
+   {
+    "id": "B03.13",
+    "batch": "B03",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 7213,
+    "end": 7239,
+    "arm": "B"
+   },
+   {
+    "id": "B02.11",
+    "batch": "B02",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 7878,
+    "end": 7910,
+    "arm": "B"
+   },
+   {
+    "id": "B02.12",
+    "batch": "B02",
+    "kind": "process",
+    "what": "sample",
+    "start": 7910,
+    "end": 8090
+   },
+   {
+    "id": "B02.13",
+    "batch": "B02",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 8090,
+    "end": 8121,
+    "arm": "B"
+   },
+   {
+    "id": "B02.14",
+    "batch": "B02",
+    "kind": "process",
+    "what": "fill",
+    "start": 8121,
+    "end": 8481
+   },
+   {
+    "id": "B07.11",
+    "batch": "B07",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 8498,
+    "end": 8530,
+    "arm": "B"
+   },
+   {
+    "id": "B07.12",
+    "batch": "B07",
+    "kind": "process",
+    "what": "sample",
+    "start": 8530,
+    "end": 8710
+   },
+   {
+    "id": "B02.15",
+    "batch": "B02",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 8531,
+    "end": 8557,
+    "arm": "B"
+   },
+   {
+    "id": "B07.13",
+    "batch": "B07",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 8710,
+    "end": 8741,
+    "arm": "B"
+   },
+   {
+    "id": "B08.11",
+    "batch": "B08",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 9223,
+    "end": 9255,
+    "arm": "B"
+   },
+   {
+    "id": "B08.12",
+    "batch": "B08",
+    "kind": "process",
+    "what": "sample",
+    "start": 9255,
+    "end": 9435
+   },
+   {
+    "id": "B07.14",
+    "batch": "B07",
+    "kind": "process",
+    "what": "fill",
+    "start": 9293,
+    "end": 9653
+   },
+   {
+    "id": "B07.15",
+    "batch": "B07",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 9658,
+    "end": 9684,
+    "arm": "B"
+   },
+   {
+    "id": "B08.13",
+    "batch": "B08",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 9684,
+    "end": 9715,
+    "arm": "B"
+   },
+   {
+    "id": "B08.14",
+    "batch": "B08",
+    "kind": "process",
+    "what": "fill",
+    "start": 9715,
+    "end": 10075
+   },
+   {
+    "id": "B06.11",
+    "batch": "B06",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 10002,
+    "end": 10034,
+    "arm": "B"
+   },
+   {
+    "id": "B06.12",
+    "batch": "B06",
+    "kind": "process",
+    "what": "sample",
+    "start": 10034,
+    "end": 10214
+   },
+   {
+    "id": "B08.15",
+    "batch": "B08",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 10075,
+    "end": 10101,
+    "arm": "B"
+   },
+   {
+    "id": "B06.13",
+    "batch": "B06",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 10214,
+    "end": 10245,
+    "arm": "B"
+   },
+   {
+    "id": "B06.14",
+    "batch": "B06",
+    "kind": "process",
+    "what": "fill",
+    "start": 10245,
+    "end": 10605
+   },
+   {
+    "id": "B06.15",
+    "batch": "B06",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 10605,
+    "end": 10631,
+    "arm": "B"
+   }
+  ]
+ },
+ {
+  "scenario": "n08-mix-once-s2",
+  "finish_tight": 11148,
+  "finish": 10874,
+  "plan": [
+   {
+    "id": "B02.00",
+    "batch": "B02",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 0,
+    "end": 27,
+    "arm": "A"
+   },
+   {
+    "id": "B02.01",
+    "batch": "B02",
+    "kind": "process",
+    "what": "thaw",
+    "start": 27,
+    "end": 507
+   },
+   {
+    "id": "B02.02",
+    "batch": "B02",
+    "kind": "move",
+    "what": "thaw -> liquid_handler",
+    "start": 507,
+    "end": 536,
+    "arm": "A"
+   },
+   {
+    "id": "B02.03",
+    "batch": "B02",
+    "kind": "process",
+    "what": "seed",
+    "start": 536,
+    "end": 1016
+   },
+   {
+    "id": "B08.00",
+    "batch": "B08",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 536,
+    "end": 563,
+    "arm": "A"
+   },
+   {
+    "id": "B08.01",
+    "batch": "B08",
+    "kind": "process",
+    "what": "thaw",
+    "start": 563,
+    "end": 1043
+   },
+   {
+    "id": "B08.02",
+    "batch": "B08",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 1043,
+    "end": 1072,
+    "arm": "A"
+   },
+   {
+    "id": "B04.00",
+    "batch": "B04",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 1072,
+    "end": 1099,
+    "arm": "A"
+   },
+   {
+    "id": "B08.03",
+    "batch": "B08",
+    "kind": "process",
+    "what": "wash",
+    "start": 1072,
+    "end": 1672
+   },
+   {
+    "id": "B02.04",
+    "batch": "B02",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 1099,
+    "end": 1129,
+    "arm": "A"
+   },
+   {
+    "id": "B04.01",
+    "batch": "B04",
+    "kind": "process",
+    "what": "thaw",
+    "start": 1099,
+    "end": 1579
+   },
+   {
+    "id": "B02.05",
+    "batch": "B02",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 1129,
+    "end": 1159,
+    "arm": "B"
+   },
+   {
+    "id": "B02.06",
+    "batch": "B02",
+    "kind": "process",
+    "what": "incubate",
+    "start": 1159,
+    "end": 3859
+   },
+   {
+    "id": "B04.02",
+    "batch": "B04",
+    "kind": "move",
+    "what": "thaw -> liquid_handler",
+    "start": 1579,
+    "end": 1608,
+    "arm": "A"
+   },
+   {
+    "id": "B04.03",
+    "batch": "B04",
+    "kind": "process",
+    "what": "seed",
+    "start": 1608,
+    "end": 2088
+   },
+   {
+    "id": "B05.00",
+    "batch": "B05",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 1641,
+    "end": 1668,
+    "arm": "A"
+   },
+   {
+    "id": "B05.01",
+    "batch": "B05",
+    "kind": "process",
+    "what": "thaw",
+    "start": 1668,
+    "end": 2148
+   },
+   {
+    "id": "B08.04",
+    "batch": "B08",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 1672,
+    "end": 1701,
+    "arm": "B"
+   },
+   {
+    "id": "B08.05",
+    "batch": "B08",
+    "kind": "process",
+    "what": "count",
+    "start": 1826,
+    "end": 2006
+   },
+   {
+    "id": "B04.04",
+    "batch": "B04",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 2088,
+    "end": 2118,
+    "arm": "A"
+   },
+   {
+    "id": "B04.05",
+    "batch": "B04",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 2118,
+    "end": 2148,
+    "arm": "B"
+   },
+   {
+    "id": "B08.06",
+    "batch": "B08",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 2118,
+    "end": 2148,
+    "arm": "A"
+   },
+   {
+    "id": "B05.02",
+    "batch": "B05",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 2148,
+    "end": 2177,
+    "arm": "A"
+   },
+   {
+    "id": "B08.07",
+    "batch": "B08",
+    "kind": "process",
+    "what": "seed",
+    "start": 2148,
+    "end": 2868
+   },
+   {
+    "id": "B05.03",
+    "batch": "B05",
+    "kind": "process",
+    "what": "wash",
+    "start": 2177,
+    "end": 2777
+   },
+   {
+    "id": "B04.06",
+    "batch": "B04",
+    "kind": "process",
+    "what": "incubate",
+    "start": 2206,
+    "end": 5051
+   },
+   {
+    "id": "B01.00",
+    "batch": "B01",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 2391,
+    "end": 2418,
+    "arm": "A"
+   },
+   {
+    "id": "B01.01",
+    "batch": "B01",
+    "kind": "process",
+    "what": "thaw",
+    "start": 2418,
+    "end": 2898
+   },
+   {
+    "id": "B05.04",
+    "batch": "B05",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 2777,
+    "end": 2806,
+    "arm": "A"
+   },
+   {
+    "id": "B08.08",
+    "batch": "B08",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 2868,
+    "end": 2898,
+    "arm": "A"
+   },
+   {
+    "id": "B01.02",
+    "batch": "B01",
+    "kind": "move",
+    "what": "thaw -> liquid_handler",
+    "start": 2898,
+    "end": 2927,
+    "arm": "A"
+   },
+   {
+    "id": "B01.03",
+    "batch": "B01",
+    "kind": "process",
+    "what": "seed",
+    "start": 2927,
+    "end": 3407
+   },
+   {
+    "id": "B05.05",
+    "batch": "B05",
+    "kind": "process",
+    "what": "count",
+    "start": 2948,
+    "end": 3128
+   },
+   {
+    "id": "B03.00",
+    "batch": "B03",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 2960,
+    "end": 2987,
+    "arm": "A"
+   },
+   {
+    "id": "B03.01",
+    "batch": "B03",
+    "kind": "process",
+    "what": "thaw",
+    "start": 2987,
+    "end": 3467
+   },
+   {
+    "id": "B08.09",
+    "batch": "B08",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 3033,
+    "end": 3063,
+    "arm": "B"
+   },
+   {
+    "id": "B08.10",
+    "batch": "B08",
+    "kind": "process",
+    "what": "incubate",
+    "start": 3063,
+    "end": 6663
+   },
+   {
+    "id": "B01.04",
+    "batch": "B01",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 3407,
+    "end": 3437,
+    "arm": "A"
+   },
+   {
+    "id": "B01.05",
+    "batch": "B01",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 3437,
+    "end": 3467,
+    "arm": "B"
+   },
+   {
+    "id": "B05.06",
+    "batch": "B05",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 3437,
+    "end": 3467,
+    "arm": "A"
+   },
+   {
+    "id": "B01.06",
+    "batch": "B01",
+    "kind": "process",
+    "what": "incubate",
+    "start": 3467,
+    "end": 6167
+   },
+   {
+    "id": "B03.02",
+    "batch": "B03",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 3467,
+    "end": 3496,
+    "arm": "A"
+   },
+   {
+    "id": "B05.07",
+    "batch": "B05",
+    "kind": "process",
+    "what": "seed",
+    "start": 3467,
+    "end": 4187
+   },
+   {
+    "id": "B03.03",
+    "batch": "B03",
+    "kind": "process",
+    "what": "wash",
+    "start": 3496,
+    "end": 4096
+   },
+   {
+    "id": "B06.00",
+    "batch": "B06",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 3542,
+    "end": 3569,
+    "arm": "A"
+   },
+   {
+    "id": "B06.01",
+    "batch": "B06",
+    "kind": "process",
+    "what": "thaw",
+    "start": 3569,
+    "end": 4049
+   },
+   {
+    "id": "B02.07",
+    "batch": "B02",
+    "kind": "move",
+    "what": "incubator -> centrifuge",
+    "start": 3859,
+    "end": 3890,
+    "arm": "B"
+   },
+   {
+    "id": "B02.08",
+    "batch": "B02",
+    "kind": "process",
+    "what": "wash",
+    "start": 3890,
+    "end": 4490
+   },
+   {
+    "id": "B06.02",
+    "batch": "B06",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 4087,
+    "end": 4116,
+    "arm": "A"
+   },
+   {
+    "id": "B03.04",
+    "batch": "B03",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 4096,
+    "end": 4125,
+    "arm": "B"
+   },
+   {
+    "id": "B06.03",
+    "batch": "B06",
+    "kind": "process",
+    "what": "wash",
+    "start": 4116,
+    "end": 4716
+   },
+   {
+    "id": "B07.00",
+    "batch": "B07",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 4116,
+    "end": 4143,
+    "arm": "A"
+   },
+   {
+    "id": "B03.05",
+    "batch": "B03",
+    "kind": "process",
+    "what": "count",
+    "start": 4125,
+    "end": 4305
+   },
+   {
+    "id": "B05.08",
+    "batch": "B05",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 4187,
+    "end": 4217,
+    "arm": "A"
+   },
+   {
+    "id": "B05.09",
+    "batch": "B05",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 4217,
+    "end": 4247,
+    "arm": "B"
+   },
+   {
+    "id": "B05.10",
+    "batch": "B05",
+    "kind": "process",
+    "what": "incubate",
+    "start": 4247,
+    "end": 7847
+   },
+   {
+    "id": "B03.06",
+    "batch": "B03",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 4305,
+    "end": 4335,
+    "arm": "A"
+   },
+   {
+    "id": "B03.07",
+    "batch": "B03",
+    "kind": "process",
+    "what": "seed",
+    "start": 4335,
+    "end": 5055
+   },
+   {
+    "id": "B02.09",
+    "batch": "B02",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 4567,
+    "end": 4596,
+    "arm": "B"
+   },
+   {
+    "id": "B02.10",
+    "batch": "B02",
+    "kind": "process",
+    "what": "count",
+    "start": 4596,
+    "end": 4776
+   },
+   {
+    "id": "B06.04",
+    "batch": "B06",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 4768,
+    "end": 4797,
+    "arm": "A"
+   },
+   {
+    "id": "B02.11",
+    "batch": "B02",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 4776,
+    "end": 4807,
+    "arm": "B"
+   },
+   {
+    "id": "B06.05",
+    "batch": "B06",
+    "kind": "process",
+    "what": "count",
+    "start": 4797,
+    "end": 4977
+   },
+   {
+    "id": "B02.12",
+    "batch": "B02",
+    "kind": "process",
+    "what": "fill",
+    "start": 4807,
+    "end": 5167
+   },
+   {
+    "id": "B04.07",
+    "batch": "B04",
+    "kind": "move",
+    "what": "incubator -> centrifuge",
+    "start": 5052,
+    "end": 5083,
+    "arm": "B"
+   },
+   {
+    "id": "B03.08",
+    "batch": "B03",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 5055,
+    "end": 5085,
+    "arm": "A"
+   },
+   {
+    "id": "B03.09",
+    "batch": "B03",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 5085,
+    "end": 5115,
+    "arm": "B"
+   },
+   {
+    "id": "B06.06",
+    "batch": "B06",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 5085,
+    "end": 5115,
+    "arm": "A"
+   },
+   {
+    "id": "B03.10",
+    "batch": "B03",
+    "kind": "process",
+    "what": "incubate",
+    "start": 5115,
+    "end": 8715
+   },
+   {
+    "id": "B06.07",
+    "batch": "B06",
+    "kind": "process",
+    "what": "seed",
+    "start": 5115,
+    "end": 5835
+   },
+   {
+    "id": "B02.13",
+    "batch": "B02",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 5167,
+    "end": 5193,
+    "arm": "B"
+   },
+   {
+    "id": "B07.01",
+    "batch": "B07",
+    "kind": "process",
+    "what": "thaw",
+    "start": 5226,
+    "end": 5706
+   },
+   {
+    "id": "B04.08",
+    "batch": "B04",
+    "kind": "process",
+    "what": "wash",
+    "start": 5399,
+    "end": 5999
+   },
+   {
+    "id": "B06.08",
+    "batch": "B06",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 5835,
+    "end": 5865,
+    "arm": "A"
+   },
+   {
+    "id": "B07.02",
+    "batch": "B07",
+    "kind": "move",
+    "what": "thaw -> liquid_handler",
+    "start": 6157,
+    "end": 6186,
+    "arm": "A"
+   },
+   {
+    "id": "B01.07",
+    "batch": "B01",
+    "kind": "move",
+    "what": "incubator -> centrifuge",
+    "start": 6167,
+    "end": 6198,
+    "arm": "B"
+   },
+   {
+    "id": "B07.03",
+    "batch": "B07",
+    "kind": "process",
+    "what": "seed",
+    "start": 6186,
+    "end": 6666
+   },
+   {
+    "id": "B01.08",
+    "batch": "B01",
+    "kind": "process",
+    "what": "wash",
+    "start": 6198,
+    "end": 6798
+   },
+   {
+    "id": "B06.09",
+    "batch": "B06",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 6198,
+    "end": 6228,
+    "arm": "B"
+   },
+   {
+    "id": "B06.10",
+    "batch": "B06",
+    "kind": "process",
+    "what": "incubate",
+    "start": 6228,
+    "end": 9828
+   },
+   {
+    "id": "B04.09",
+    "batch": "B04",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 6249,
+    "end": 6278,
+    "arm": "A"
+   },
+   {
+    "id": "B04.10",
+    "batch": "B04",
+    "kind": "process",
+    "what": "count",
+    "start": 6278,
+    "end": 6458
+   },
+   {
+    "id": "B04.11",
+    "batch": "B04",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 6458,
+    "end": 6489,
+    "arm": "B"
+   },
+   {
+    "id": "B04.12",
+    "batch": "B04",
+    "kind": "process",
+    "what": "fill",
+    "start": 6489,
+    "end": 6849
+   },
+   {
+    "id": "B08.11",
+    "batch": "B08",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 6664,
+    "end": 6696,
+    "arm": "B"
+   },
+   {
+    "id": "B07.04",
+    "batch": "B07",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 6666,
+    "end": 6696,
+    "arm": "A"
+   },
+   {
+    "id": "B07.05",
+    "batch": "B07",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 6696,
+    "end": 6726,
+    "arm": "B"
+   },
+   {
+    "id": "B08.12",
+    "batch": "B08",
+    "kind": "process",
+    "what": "sample",
+    "start": 6696,
+    "end": 6876
+   },
+   {
+    "id": "B07.06",
+    "batch": "B07",
+    "kind": "process",
+    "what": "incubate",
+    "start": 6726,
+    "end": 9426
+   },
+   {
+    "id": "B04.13",
+    "batch": "B04",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 6850,
+    "end": 6876,
+    "arm": "B"
+   },
+   {
+    "id": "B01.09",
+    "batch": "B01",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 6867,
+    "end": 6896,
+    "arm": "A"
+   },
+   {
+    "id": "B08.13",
+    "batch": "B08",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 6876,
+    "end": 6907,
+    "arm": "B"
+   },
+   {
+    "id": "B01.10",
+    "batch": "B01",
+    "kind": "process",
+    "what": "count",
+    "start": 6896,
+    "end": 7076
+   },
+   {
+    "id": "B08.14",
+    "batch": "B08",
+    "kind": "process",
+    "what": "fill",
+    "start": 6907,
+    "end": 7267
+   },
+   {
+    "id": "B08.15",
+    "batch": "B08",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 7267,
+    "end": 7293,
+    "arm": "B"
+   },
+   {
+    "id": "B01.11",
+    "batch": "B01",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 7703,
+    "end": 7734,
+    "arm": "B"
+   },
+   {
+    "id": "B01.12",
+    "batch": "B01",
+    "kind": "process",
+    "what": "fill",
+    "start": 7734,
+    "end": 8094
+   },
+   {
+    "id": "B05.11",
+    "batch": "B05",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 7852,
+    "end": 7884,
+    "arm": "B"
+   },
+   {
+    "id": "B05.12",
+    "batch": "B05",
+    "kind": "process",
+    "what": "sample",
+    "start": 7884,
+    "end": 8064
+   },
+   {
+    "id": "B01.13",
+    "batch": "B01",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 8094,
+    "end": 8120,
+    "arm": "B"
+   },
+   {
+    "id": "B05.13",
+    "batch": "B05",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 8120,
+    "end": 8151,
+    "arm": "B"
+   },
+   {
+    "id": "B05.14",
+    "batch": "B05",
+    "kind": "process",
+    "what": "fill",
+    "start": 8151,
+    "end": 8511
+   },
+   {
+    "id": "B05.15",
+    "batch": "B05",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 8511,
+    "end": 8537,
+    "arm": "B"
+   },
+   {
+    "id": "B03.11",
+    "batch": "B03",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 8783,
+    "end": 8815,
+    "arm": "B"
+   },
+   {
+    "id": "B03.12",
+    "batch": "B03",
+    "kind": "process",
+    "what": "sample",
+    "start": 8815,
+    "end": 8995
+   },
+   {
+    "id": "B03.13",
+    "batch": "B03",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 8995,
+    "end": 9026,
+    "arm": "B"
+   },
+   {
+    "id": "B03.14",
+    "batch": "B03",
+    "kind": "process",
+    "what": "fill",
+    "start": 9026,
+    "end": 9386
+   },
+   {
+    "id": "B03.15",
+    "batch": "B03",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 9386,
+    "end": 9412,
+    "arm": "B"
+   },
+   {
+    "id": "B07.07",
+    "batch": "B07",
+    "kind": "move",
+    "what": "incubator -> centrifuge",
+    "start": 9426,
+    "end": 9457,
+    "arm": "B"
+   },
+   {
+    "id": "B07.08",
+    "batch": "B07",
+    "kind": "process",
+    "what": "wash",
+    "start": 9457,
+    "end": 10057
+   },
+   {
+    "id": "B06.11",
+    "batch": "B06",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 9828,
+    "end": 9860,
+    "arm": "B"
+   },
+   {
+    "id": "B06.12",
+    "batch": "B06",
+    "kind": "process",
+    "what": "sample",
+    "start": 9860,
+    "end": 10040
+   },
+   {
+    "id": "B06.13",
+    "batch": "B06",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 10040,
+    "end": 10071,
+    "arm": "B"
+   },
+   {
+    "id": "B07.09",
+    "batch": "B07",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 10057,
+    "end": 10086,
+    "arm": "A"
+   },
+   {
+    "id": "B06.14",
+    "batch": "B06",
+    "kind": "process",
+    "what": "fill",
+    "start": 10071,
+    "end": 10431
+   },
+   {
+    "id": "B07.10",
+    "batch": "B07",
+    "kind": "process",
+    "what": "count",
+    "start": 10086,
+    "end": 10266
+   },
+   {
+    "id": "B06.15",
+    "batch": "B06",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 10431,
+    "end": 10457,
+    "arm": "B"
+   },
+   {
+    "id": "B07.11",
+    "batch": "B07",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 10457,
+    "end": 10488,
+    "arm": "B"
+   },
+   {
+    "id": "B07.12",
+    "batch": "B07",
+    "kind": "process",
+    "what": "fill",
+    "start": 10488,
+    "end": 10848
+   },
+   {
+    "id": "B07.13",
+    "batch": "B07",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 10848,
+    "end": 10874,
+    "arm": "B"
+   }
+  ]
+ },
+ {
+  "scenario": "n08-mix-stag-s1",
+  "finish_tight": 14850,
+  "finish": 14850,
+  "plan": [
+   {
+    "id": "B01.00",
+    "batch": "B01",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 0,
+    "end": 27,
+    "arm": "A"
+   },
+   {
+    "id": "B01.01",
+    "batch": "B01",
+    "kind": "process",
+    "what": "thaw",
+    "start": 27,
+    "end": 507
+   },
+   {
+    "id": "B01.02",
+    "batch": "B01",
+    "kind": "move",
+    "what": "thaw -> liquid_handler",
+    "start": 507,
+    "end": 536,
+    "arm": "A"
+   },
+   {
+    "id": "B01.03",
+    "batch": "B01",
+    "kind": "process",
+    "what": "seed",
+    "start": 536,
+    "end": 1016
+   },
+   {
+    "id": "B01.04",
+    "batch": "B01",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 1016,
+    "end": 1046,
+    "arm": "A"
+   },
+   {
+    "id": "B01.05",
+    "batch": "B01",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 1046,
+    "end": 1076,
+    "arm": "B"
+   },
+   {
+    "id": "B01.06",
+    "batch": "B01",
+    "kind": "process",
+    "what": "incubate",
+    "start": 1076,
+    "end": 3776
+   },
+   {
+    "id": "B02.00",
+    "batch": "B02",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 1182,
+    "end": 1209,
+    "arm": "A"
+   },
+   {
+    "id": "B02.01",
+    "batch": "B02",
+    "kind": "process",
+    "what": "thaw",
+    "start": 1209,
+    "end": 1689
+   },
+   {
+    "id": "B02.02",
+    "batch": "B02",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 1689,
+    "end": 1718,
+    "arm": "A"
+   },
+   {
+    "id": "B02.03",
+    "batch": "B02",
+    "kind": "process",
+    "what": "wash",
+    "start": 2162,
+    "end": 2762
+   },
+   {
+    "id": "B03.00",
+    "batch": "B03",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 2328,
+    "end": 2355,
+    "arm": "A"
+   },
+   {
+    "id": "B03.01",
+    "batch": "B03",
+    "kind": "process",
+    "what": "thaw",
+    "start": 2355,
+    "end": 2835
+   },
+   {
+    "id": "B02.04",
+    "batch": "B02",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 2762,
+    "end": 2791,
+    "arm": "B"
+   },
+   {
+    "id": "B03.02",
+    "batch": "B03",
+    "kind": "move",
+    "what": "thaw -> liquid_handler",
+    "start": 2835,
+    "end": 2864,
+    "arm": "A"
+   },
+   {
+    "id": "B03.03",
+    "batch": "B03",
+    "kind": "process",
+    "what": "seed",
+    "start": 2864,
+    "end": 3344
+   },
+   {
+    "id": "B03.04",
+    "batch": "B03",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 3344,
+    "end": 3374,
+    "arm": "A"
+   },
+   {
+    "id": "B03.05",
+    "batch": "B03",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 3374,
+    "end": 3404,
+    "arm": "B"
+   },
+   {
+    "id": "B03.06",
+    "batch": "B03",
+    "kind": "process",
+    "what": "incubate",
+    "start": 3404,
+    "end": 6104
+   },
+   {
+    "id": "B04.00",
+    "batch": "B04",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 3426,
+    "end": 3453,
+    "arm": "A"
+   },
+   {
+    "id": "B04.01",
+    "batch": "B04",
+    "kind": "process",
+    "what": "thaw",
+    "start": 3453,
+    "end": 3933
+   },
+   {
+    "id": "B02.05",
+    "batch": "B02",
+    "kind": "process",
+    "what": "count",
+    "start": 3542,
+    "end": 3722
+   },
+   {
+    "id": "B01.07",
+    "batch": "B01",
+    "kind": "move",
+    "what": "incubator -> centrifuge",
+    "start": 3776,
+    "end": 3807,
+    "arm": "B"
+   },
+   {
+    "id": "B01.08",
+    "batch": "B01",
+    "kind": "process",
+    "what": "wash",
+    "start": 3807,
+    "end": 4407
+   },
+   {
+    "id": "B04.02",
+    "batch": "B04",
+    "kind": "move",
+    "what": "thaw -> liquid_handler",
+    "start": 3933,
+    "end": 3962,
+    "arm": "A"
+   },
+   {
+    "id": "B04.03",
+    "batch": "B04",
+    "kind": "process",
+    "what": "seed",
+    "start": 3962,
+    "end": 4442
+   },
+   {
+    "id": "B04.04",
+    "batch": "B04",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 4442,
+    "end": 4472,
+    "arm": "A"
+   },
+   {
+    "id": "B02.06",
+    "batch": "B02",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 4472,
+    "end": 4502,
+    "arm": "A"
+   },
+   {
+    "id": "B04.05",
+    "batch": "B04",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 4472,
+    "end": 4502,
+    "arm": "B"
+   },
+   {
+    "id": "B01.09",
+    "batch": "B01",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 4502,
+    "end": 4531,
+    "arm": "B"
+   },
+   {
+    "id": "B02.07",
+    "batch": "B02",
+    "kind": "process",
+    "what": "seed",
+    "start": 4502,
+    "end": 5222
+   },
+   {
+    "id": "B04.06",
+    "batch": "B04",
+    "kind": "process",
+    "what": "incubate",
+    "start": 4502,
+    "end": 7202
+   },
+   {
+    "id": "B01.10",
+    "batch": "B01",
+    "kind": "process",
+    "what": "count",
+    "start": 4531,
+    "end": 4711
+   },
+   {
+    "id": "B01.11",
+    "batch": "B01",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 4711,
+    "end": 4742,
+    "arm": "B"
+   },
+   {
+    "id": "B01.12",
+    "batch": "B01",
+    "kind": "process",
+    "what": "fill",
+    "start": 4742,
+    "end": 5102
+   },
+   {
+    "id": "B05.00",
+    "batch": "B05",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 4794,
+    "end": 4821,
+    "arm": "A"
+   },
+   {
+    "id": "B05.01",
+    "batch": "B05",
+    "kind": "process",
+    "what": "thaw",
+    "start": 4821,
+    "end": 5301
+   },
+   {
+    "id": "B01.13",
+    "batch": "B01",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 5102,
+    "end": 5128,
+    "arm": "B"
+   },
+   {
+    "id": "B02.08",
+    "batch": "B02",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 5222,
+    "end": 5252,
+    "arm": "A"
+   },
+   {
+    "id": "B02.09",
+    "batch": "B02",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 5252,
+    "end": 5282,
+    "arm": "B"
+   },
+   {
+    "id": "B02.10",
+    "batch": "B02",
+    "kind": "process",
+    "what": "incubate",
+    "start": 5282,
+    "end": 8882
+   },
+   {
+    "id": "B05.02",
+    "batch": "B05",
+    "kind": "move",
+    "what": "thaw -> liquid_handler",
+    "start": 5301,
+    "end": 5330,
+    "arm": "A"
+   },
+   {
+    "id": "B05.03",
+    "batch": "B05",
+    "kind": "process",
+    "what": "seed",
+    "start": 5330,
+    "end": 5810
+   },
+   {
+    "id": "B05.04",
+    "batch": "B05",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 5810,
+    "end": 5840,
+    "arm": "A"
+   },
+   {
+    "id": "B05.05",
+    "batch": "B05",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 5840,
+    "end": 5870,
+    "arm": "B"
+   },
+   {
+    "id": "B05.06",
+    "batch": "B05",
+    "kind": "process",
+    "what": "incubate",
+    "start": 5870,
+    "end": 8570
+   },
+   {
+    "id": "B03.07",
+    "batch": "B03",
+    "kind": "move",
+    "what": "incubator -> centrifuge",
+    "start": 6104,
+    "end": 6135,
+    "arm": "B"
+   },
+   {
+    "id": "B03.08",
+    "batch": "B03",
+    "kind": "process",
+    "what": "wash",
+    "start": 6135,
+    "end": 6735
+   },
+   {
+    "id": "B06.00",
+    "batch": "B06",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 6234,
+    "end": 6261,
+    "arm": "A"
+   },
+   {
+    "id": "B06.01",
+    "batch": "B06",
+    "kind": "process",
+    "what": "thaw",
+    "start": 6261,
+    "end": 6741
+   },
+   {
+    "id": "B03.09",
+    "batch": "B03",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 6735,
+    "end": 6764,
+    "arm": "B"
+   },
+   {
+    "id": "B06.02",
+    "batch": "B06",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 6741,
+    "end": 6770,
+    "arm": "A"
+   },
+   {
+    "id": "B03.10",
+    "batch": "B03",
+    "kind": "process",
+    "what": "count",
+    "start": 6764,
+    "end": 6944
+   },
+   {
+    "id": "B06.03",
+    "batch": "B06",
+    "kind": "process",
+    "what": "wash",
+    "start": 6770,
+    "end": 7370
+   },
+   {
+    "id": "B03.11",
+    "batch": "B03",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 6944,
+    "end": 6975,
+    "arm": "B"
+   },
+   {
+    "id": "B03.12",
+    "batch": "B03",
+    "kind": "process",
+    "what": "fill",
+    "start": 6975,
+    "end": 7335
+   },
+   {
+    "id": "B07.00",
+    "batch": "B07",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 7134,
+    "end": 7161,
+    "arm": "A"
+   },
+   {
+    "id": "B07.01",
+    "batch": "B07",
+    "kind": "process",
+    "what": "thaw",
+    "start": 7161,
+    "end": 7641
+   },
+   {
+    "id": "B04.07",
+    "batch": "B04",
+    "kind": "move",
+    "what": "incubator -> centrifuge",
+    "start": 7202,
+    "end": 7233,
+    "arm": "B"
+   },
+   {
+    "id": "B04.08",
+    "batch": "B04",
+    "kind": "process",
+    "what": "wash",
+    "start": 7233,
+    "end": 7833
+   },
+   {
+    "id": "B03.13",
+    "batch": "B03",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 7335,
+    "end": 7361,
+    "arm": "B"
+   },
+   {
+    "id": "B06.04",
+    "batch": "B06",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 7370,
+    "end": 7399,
+    "arm": "B"
+   },
+   {
+    "id": "B06.05",
+    "batch": "B06",
+    "kind": "process",
+    "what": "count",
+    "start": 7399,
+    "end": 7579
+   },
+   {
+    "id": "B06.06",
+    "batch": "B06",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 7579,
+    "end": 7609,
+    "arm": "A"
+   },
+   {
+    "id": "B06.07",
+    "batch": "B06",
+    "kind": "process",
+    "what": "seed",
+    "start": 7609,
+    "end": 8329
+   },
+   {
+    "id": "B07.02",
+    "batch": "B07",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 7641,
+    "end": 7670,
+    "arm": "A"
+   },
+   {
+    "id": "B07.03",
+    "batch": "B07",
+    "kind": "process",
+    "what": "wash",
+    "start": 7670,
+    "end": 8270
+   },
+   {
+    "id": "B04.09",
+    "batch": "B04",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 7833,
+    "end": 7862,
+    "arm": "B"
+   },
+   {
+    "id": "B04.10",
+    "batch": "B04",
+    "kind": "process",
+    "what": "count",
+    "start": 7862,
+    "end": 8042
+   },
+   {
+    "id": "B04.11",
+    "batch": "B04",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 8042,
+    "end": 8073,
+    "arm": "B"
+   },
+   {
+    "id": "B04.12",
+    "batch": "B04",
+    "kind": "process",
+    "what": "fill",
+    "start": 8073,
+    "end": 8433
+   },
+   {
+    "id": "B07.04",
+    "batch": "B07",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 8270,
+    "end": 8299,
+    "arm": "B"
+   },
+   {
+    "id": "B07.05",
+    "batch": "B07",
+    "kind": "process",
+    "what": "count",
+    "start": 8299,
+    "end": 8479
+   },
+   {
+    "id": "B06.08",
+    "batch": "B06",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 8329,
+    "end": 8359,
+    "arm": "A"
+   },
+   {
+    "id": "B06.09",
+    "batch": "B06",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 8359,
+    "end": 8389,
+    "arm": "B"
+   },
+   {
+    "id": "B06.10",
+    "batch": "B06",
+    "kind": "process",
+    "what": "incubate",
+    "start": 8389,
+    "end": 11989
+   },
+   {
+    "id": "B04.13",
+    "batch": "B04",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 8433,
+    "end": 8459,
+    "arm": "B"
+   },
+   {
+    "id": "B08.00",
+    "batch": "B08",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 8466,
+    "end": 8493,
+    "arm": "A"
+   },
+   {
+    "id": "B07.06",
+    "batch": "B07",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 8493,
+    "end": 8523,
+    "arm": "A"
+   },
+   {
+    "id": "B08.01",
+    "batch": "B08",
+    "kind": "process",
+    "what": "thaw",
+    "start": 8493,
+    "end": 8973
+   },
+   {
+    "id": "B07.07",
+    "batch": "B07",
+    "kind": "process",
+    "what": "seed",
+    "start": 8523,
+    "end": 9243
+   },
+   {
+    "id": "B05.07",
+    "batch": "B05",
+    "kind": "move",
+    "what": "incubator -> centrifuge",
+    "start": 8570,
+    "end": 8601,
+    "arm": "B"
+   },
+   {
+    "id": "B05.08",
+    "batch": "B05",
+    "kind": "process",
+    "what": "wash",
+    "start": 8601,
+    "end": 9201
+   },
+   {
+    "id": "B02.11",
+    "batch": "B02",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 8882,
+    "end": 8914,
+    "arm": "B"
+   },
+   {
+    "id": "B02.12",
+    "batch": "B02",
+    "kind": "process",
+    "what": "sample",
+    "start": 8914,
+    "end": 9094
+   },
+   {
+    "id": "B08.02",
+    "batch": "B08",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 8973,
+    "end": 9002,
+    "arm": "A"
+   },
+   {
+    "id": "B08.03",
+    "batch": "B08",
+    "kind": "process",
+    "what": "wash",
+    "start": 9002,
+    "end": 9602
+   },
+   {
+    "id": "B02.13",
+    "batch": "B02",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 9094,
+    "end": 9125,
+    "arm": "B"
+   },
+   {
+    "id": "B02.14",
+    "batch": "B02",
+    "kind": "process",
+    "what": "fill",
+    "start": 9125,
+    "end": 9485
+   },
+   {
+    "id": "B05.09",
+    "batch": "B05",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 9201,
+    "end": 9230,
+    "arm": "B"
+   },
+   {
+    "id": "B05.10",
+    "batch": "B05",
+    "kind": "process",
+    "what": "count",
+    "start": 9230,
+    "end": 9410
+   },
+   {
+    "id": "B07.08",
+    "batch": "B07",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 9243,
+    "end": 9273,
+    "arm": "A"
+   },
+   {
+    "id": "B07.09",
+    "batch": "B07",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 9273,
+    "end": 9303,
+    "arm": "B"
+   },
+   {
+    "id": "B07.10",
+    "batch": "B07",
+    "kind": "process",
+    "what": "incubate",
+    "start": 9303,
+    "end": 12903
+   },
+   {
+    "id": "B02.15",
+    "batch": "B02",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 9485,
+    "end": 9511,
+    "arm": "B"
+   },
+   {
+    "id": "B05.11",
+    "batch": "B05",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 9511,
+    "end": 9542,
+    "arm": "B"
+   },
+   {
+    "id": "B05.12",
+    "batch": "B05",
+    "kind": "process",
+    "what": "fill",
+    "start": 9542,
+    "end": 9902
+   },
+   {
+    "id": "B08.04",
+    "batch": "B08",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 9602,
+    "end": 9631,
+    "arm": "B"
+   },
+   {
+    "id": "B08.05",
+    "batch": "B08",
+    "kind": "process",
+    "what": "count",
+    "start": 9631,
+    "end": 9811
+   },
+   {
+    "id": "B08.06",
+    "batch": "B08",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 9811,
+    "end": 9841,
+    "arm": "A"
+   },
+   {
+    "id": "B08.07",
+    "batch": "B08",
+    "kind": "process",
+    "what": "seed",
+    "start": 9841,
+    "end": 10561
+   },
+   {
+    "id": "B05.13",
+    "batch": "B05",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 9902,
+    "end": 9928,
+    "arm": "B"
+   },
+   {
+    "id": "B08.08",
+    "batch": "B08",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 10561,
+    "end": 10591,
+    "arm": "A"
+   },
+   {
+    "id": "B08.09",
+    "batch": "B08",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 10591,
+    "end": 10621,
+    "arm": "B"
+   },
+   {
+    "id": "B08.10",
+    "batch": "B08",
+    "kind": "process",
+    "what": "incubate",
+    "start": 10621,
+    "end": 14221
+   },
+   {
+    "id": "B06.11",
+    "batch": "B06",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 11989,
+    "end": 12021,
+    "arm": "B"
+   },
+   {
+    "id": "B06.12",
+    "batch": "B06",
+    "kind": "process",
+    "what": "sample",
+    "start": 12021,
+    "end": 12201
+   },
+   {
+    "id": "B06.13",
+    "batch": "B06",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 12201,
+    "end": 12232,
+    "arm": "B"
+   },
+   {
+    "id": "B06.14",
+    "batch": "B06",
+    "kind": "process",
+    "what": "fill",
+    "start": 12232,
+    "end": 12592
+   },
+   {
+    "id": "B06.15",
+    "batch": "B06",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 12592,
+    "end": 12618,
+    "arm": "B"
+   },
+   {
+    "id": "B07.11",
+    "batch": "B07",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 12903,
+    "end": 12935,
+    "arm": "B"
+   },
+   {
+    "id": "B07.12",
+    "batch": "B07",
+    "kind": "process",
+    "what": "sample",
+    "start": 12935,
+    "end": 13115
+   },
+   {
+    "id": "B07.13",
+    "batch": "B07",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 13115,
+    "end": 13146,
+    "arm": "B"
+   },
+   {
+    "id": "B07.14",
+    "batch": "B07",
+    "kind": "process",
+    "what": "fill",
+    "start": 13146,
+    "end": 13506
+   },
+   {
+    "id": "B07.15",
+    "batch": "B07",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 13506,
+    "end": 13532,
+    "arm": "B"
+   },
+   {
+    "id": "B08.11",
+    "batch": "B08",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 14221,
+    "end": 14253,
+    "arm": "B"
+   },
+   {
+    "id": "B08.12",
+    "batch": "B08",
+    "kind": "process",
+    "what": "sample",
+    "start": 14253,
+    "end": 14433
+   },
+   {
+    "id": "B08.13",
+    "batch": "B08",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 14433,
+    "end": 14464,
+    "arm": "B"
+   },
+   {
+    "id": "B08.14",
+    "batch": "B08",
+    "kind": "process",
+    "what": "fill",
+    "start": 14464,
+    "end": 14824
+   },
+   {
+    "id": "B08.15",
+    "batch": "B08",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 14824,
+    "end": 14850,
+    "arm": "B"
+   }
+  ]
+ },
+ {
+  "scenario": "n08-mix-stag-s2",
+  "finish_tight": 14964,
+  "finish": 14964,
+  "plan": [
+   {
+    "id": "B01.00",
+    "batch": "B01",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 0,
+    "end": 27,
+    "arm": "A"
+   },
+   {
+    "id": "B01.01",
+    "batch": "B01",
+    "kind": "process",
+    "what": "thaw",
+    "start": 27,
+    "end": 507
+   },
+   {
+    "id": "B01.02",
+    "batch": "B01",
+    "kind": "move",
+    "what": "thaw -> liquid_handler",
+    "start": 507,
+    "end": 536,
+    "arm": "A"
+   },
+   {
+    "id": "B01.03",
+    "batch": "B01",
+    "kind": "process",
+    "what": "seed",
+    "start": 536,
+    "end": 1016
+   },
+   {
+    "id": "B01.04",
+    "batch": "B01",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 1016,
+    "end": 1046,
+    "arm": "A"
+   },
+   {
+    "id": "B01.05",
+    "batch": "B01",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 1046,
+    "end": 1076,
+    "arm": "B"
+   },
+   {
+    "id": "B02.00",
+    "batch": "B02",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 1050,
+    "end": 1077,
+    "arm": "A"
+   },
+   {
+    "id": "B01.06",
+    "batch": "B01",
+    "kind": "process",
+    "what": "incubate",
+    "start": 1076,
+    "end": 3776
+   },
+   {
+    "id": "B02.01",
+    "batch": "B02",
+    "kind": "process",
+    "what": "thaw",
+    "start": 1077,
+    "end": 1557
+   },
+   {
+    "id": "B02.02",
+    "batch": "B02",
+    "kind": "move",
+    "what": "thaw -> liquid_handler",
+    "start": 1557,
+    "end": 1586,
+    "arm": "A"
+   },
+   {
+    "id": "B02.03",
+    "batch": "B02",
+    "kind": "process",
+    "what": "seed",
+    "start": 1586,
+    "end": 2066
+   },
+   {
+    "id": "B02.04",
+    "batch": "B02",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 2066,
+    "end": 2096,
+    "arm": "A"
+   },
+   {
+    "id": "B02.05",
+    "batch": "B02",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 2096,
+    "end": 2126,
+    "arm": "B"
+   },
+   {
+    "id": "B02.06",
+    "batch": "B02",
+    "kind": "process",
+    "what": "incubate",
+    "start": 2126,
+    "end": 4826
+   },
+   {
+    "id": "B03.00",
+    "batch": "B03",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 2226,
+    "end": 2253,
+    "arm": "A"
+   },
+   {
+    "id": "B03.01",
+    "batch": "B03",
+    "kind": "process",
+    "what": "thaw",
+    "start": 2253,
+    "end": 2733
+   },
+   {
+    "id": "B03.02",
+    "batch": "B03",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 2733,
+    "end": 2762,
+    "arm": "A"
+   },
+   {
+    "id": "B03.03",
+    "batch": "B03",
+    "kind": "process",
+    "what": "wash",
+    "start": 2762,
+    "end": 3362
+   },
+   {
+    "id": "B04.00",
+    "batch": "B04",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 3324,
+    "end": 3351,
+    "arm": "A"
+   },
+   {
+    "id": "B04.01",
+    "batch": "B04",
+    "kind": "process",
+    "what": "thaw",
+    "start": 3351,
+    "end": 3831
+   },
+   {
+    "id": "B03.04",
+    "batch": "B03",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 3362,
+    "end": 3391,
+    "arm": "B"
+   },
+   {
+    "id": "B03.05",
+    "batch": "B03",
+    "kind": "process",
+    "what": "count",
+    "start": 3440,
+    "end": 3620
+   },
+   {
+    "id": "B01.07",
+    "batch": "B01",
+    "kind": "move",
+    "what": "incubator -> centrifuge",
+    "start": 3776,
+    "end": 3807,
+    "arm": "B"
+   },
+   {
+    "id": "B01.08",
+    "batch": "B01",
+    "kind": "process",
+    "what": "wash",
+    "start": 3807,
+    "end": 4407
+   },
+   {
+    "id": "B04.02",
+    "batch": "B04",
+    "kind": "move",
+    "what": "thaw -> liquid_handler",
+    "start": 3831,
+    "end": 3860,
+    "arm": "A"
+   },
+   {
+    "id": "B04.03",
+    "batch": "B04",
+    "kind": "process",
+    "what": "seed",
+    "start": 3860,
+    "end": 4340
+   },
+   {
+    "id": "B04.04",
+    "batch": "B04",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 4340,
+    "end": 4370,
+    "arm": "A"
+   },
+   {
+    "id": "B03.06",
+    "batch": "B03",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 4370,
+    "end": 4400,
+    "arm": "A"
+   },
+   {
+    "id": "B04.05",
+    "batch": "B04",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 4370,
+    "end": 4400,
+    "arm": "B"
+   },
+   {
+    "id": "B03.07",
+    "batch": "B03",
+    "kind": "process",
+    "what": "seed",
+    "start": 4400,
+    "end": 5120
+   },
+   {
+    "id": "B04.06",
+    "batch": "B04",
+    "kind": "process",
+    "what": "incubate",
+    "start": 4400,
+    "end": 7100
+   },
+   {
+    "id": "B01.09",
+    "batch": "B01",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 4407,
+    "end": 4436,
+    "arm": "B"
+   },
+   {
+    "id": "B01.10",
+    "batch": "B01",
+    "kind": "process",
+    "what": "count",
+    "start": 4436,
+    "end": 4616
+   },
+   {
+    "id": "B01.11",
+    "batch": "B01",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 4616,
+    "end": 4647,
+    "arm": "B"
+   },
+   {
+    "id": "B01.12",
+    "batch": "B01",
+    "kind": "process",
+    "what": "fill",
+    "start": 4647,
+    "end": 5007
+   },
+   {
+    "id": "B02.07",
+    "batch": "B02",
+    "kind": "move",
+    "what": "incubator -> centrifuge",
+    "start": 4826,
+    "end": 4857,
+    "arm": "B"
+   },
+   {
+    "id": "B02.08",
+    "batch": "B02",
+    "kind": "process",
+    "what": "wash",
+    "start": 4857,
+    "end": 5457
+   },
+   {
+    "id": "B05.00",
+    "batch": "B05",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 4908,
+    "end": 4935,
+    "arm": "A"
+   },
+   {
+    "id": "B05.01",
+    "batch": "B05",
+    "kind": "process",
+    "what": "thaw",
+    "start": 4935,
+    "end": 5415
+   },
+   {
+    "id": "B01.13",
+    "batch": "B01",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 5007,
+    "end": 5033,
+    "arm": "B"
+   },
+   {
+    "id": "B03.08",
+    "batch": "B03",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 5120,
+    "end": 5150,
+    "arm": "A"
+   },
+   {
+    "id": "B03.09",
+    "batch": "B03",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 5150,
+    "end": 5180,
+    "arm": "B"
+   },
+   {
+    "id": "B03.10",
+    "batch": "B03",
+    "kind": "process",
+    "what": "incubate",
+    "start": 5180,
+    "end": 8780
+   },
+   {
+    "id": "B05.02",
+    "batch": "B05",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 5415,
+    "end": 5444,
+    "arm": "A"
+   },
+   {
+    "id": "B05.03",
+    "batch": "B05",
+    "kind": "process",
+    "what": "wash",
+    "start": 5444,
+    "end": 6044
+   },
+   {
+    "id": "B02.09",
+    "batch": "B02",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 5457,
+    "end": 5486,
+    "arm": "B"
+   },
+   {
+    "id": "B02.10",
+    "batch": "B02",
+    "kind": "process",
+    "what": "count",
+    "start": 5486,
+    "end": 5666
+   },
+   {
+    "id": "B02.11",
+    "batch": "B02",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 5666,
+    "end": 5697,
+    "arm": "B"
+   },
+   {
+    "id": "B02.12",
+    "batch": "B02",
+    "kind": "process",
+    "what": "fill",
+    "start": 5697,
+    "end": 6057
+   },
+   {
+    "id": "B05.04",
+    "batch": "B05",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 6044,
+    "end": 6073,
+    "arm": "B"
+   },
+   {
+    "id": "B02.13",
+    "batch": "B02",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 6073,
+    "end": 6099,
+    "arm": "B"
+   },
+   {
+    "id": "B05.05",
+    "batch": "B05",
+    "kind": "process",
+    "what": "count",
+    "start": 6073,
+    "end": 6253
+   },
+   {
+    "id": "B05.06",
+    "batch": "B05",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 6253,
+    "end": 6283,
+    "arm": "A"
+   },
+   {
+    "id": "B05.07",
+    "batch": "B05",
+    "kind": "process",
+    "what": "seed",
+    "start": 6283,
+    "end": 7003
+   },
+   {
+    "id": "B06.00",
+    "batch": "B06",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 6300,
+    "end": 6327,
+    "arm": "A"
+   },
+   {
+    "id": "B06.01",
+    "batch": "B06",
+    "kind": "process",
+    "what": "thaw",
+    "start": 6327,
+    "end": 6807
+   },
+   {
+    "id": "B06.02",
+    "batch": "B06",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 6807,
+    "end": 6836,
+    "arm": "A"
+   },
+   {
+    "id": "B06.03",
+    "batch": "B06",
+    "kind": "process",
+    "what": "wash",
+    "start": 6836,
+    "end": 7436
+   },
+   {
+    "id": "B05.08",
+    "batch": "B05",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 7003,
+    "end": 7033,
+    "arm": "A"
+   },
+   {
+    "id": "B05.09",
+    "batch": "B05",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 7033,
+    "end": 7063,
+    "arm": "B"
+   },
+   {
+    "id": "B05.10",
+    "batch": "B05",
+    "kind": "process",
+    "what": "incubate",
+    "start": 7063,
+    "end": 10663
+   },
+   {
+    "id": "B04.07",
+    "batch": "B04",
+    "kind": "move",
+    "what": "incubator -> centrifuge",
+    "start": 7100,
+    "end": 7131,
+    "arm": "B"
+   },
+   {
+    "id": "B04.08",
+    "batch": "B04",
+    "kind": "process",
+    "what": "wash",
+    "start": 7131,
+    "end": 7731
+   },
+   {
+    "id": "B07.00",
+    "batch": "B07",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 7284,
+    "end": 7311,
+    "arm": "A"
+   },
+   {
+    "id": "B07.01",
+    "batch": "B07",
+    "kind": "process",
+    "what": "thaw",
+    "start": 7311,
+    "end": 7791
+   },
+   {
+    "id": "B04.09",
+    "batch": "B04",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 7731,
+    "end": 7760,
+    "arm": "B"
+   },
+   {
+    "id": "B04.10",
+    "batch": "B04",
+    "kind": "process",
+    "what": "count",
+    "start": 7760,
+    "end": 7940
+   },
+   {
+    "id": "B07.02",
+    "batch": "B07",
+    "kind": "move",
+    "what": "thaw -> liquid_handler",
+    "start": 7791,
+    "end": 7820,
+    "arm": "A"
+   },
+   {
+    "id": "B07.03",
+    "batch": "B07",
+    "kind": "process",
+    "what": "seed",
+    "start": 7820,
+    "end": 8300
+   },
+   {
+    "id": "B04.11",
+    "batch": "B04",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 7940,
+    "end": 7971,
+    "arm": "B"
+   },
+   {
+    "id": "B04.12",
+    "batch": "B04",
+    "kind": "process",
+    "what": "fill",
+    "start": 7971,
+    "end": 8331
+   },
+   {
+    "id": "B06.04",
+    "batch": "B06",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 7971,
+    "end": 8000,
+    "arm": "B"
+   },
+   {
+    "id": "B06.05",
+    "batch": "B06",
+    "kind": "process",
+    "what": "count",
+    "start": 8000,
+    "end": 8180
+   },
+   {
+    "id": "B07.04",
+    "batch": "B07",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 8300,
+    "end": 8330,
+    "arm": "A"
+   },
+   {
+    "id": "B06.06",
+    "batch": "B06",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 8330,
+    "end": 8360,
+    "arm": "A"
+   },
+   {
+    "id": "B04.13",
+    "batch": "B04",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 8331,
+    "end": 8357,
+    "arm": "B"
+   },
+   {
+    "id": "B07.05",
+    "batch": "B07",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 8357,
+    "end": 8387,
+    "arm": "B"
+   },
+   {
+    "id": "B06.07",
+    "batch": "B06",
+    "kind": "process",
+    "what": "seed",
+    "start": 8360,
+    "end": 9080
+   },
+   {
+    "id": "B07.06",
+    "batch": "B07",
+    "kind": "process",
+    "what": "incubate",
+    "start": 8387,
+    "end": 11087
+   },
+   {
+    "id": "B08.00",
+    "batch": "B08",
+    "kind": "move",
+    "what": "store -> thaw",
+    "start": 8580,
+    "end": 8607,
+    "arm": "A"
+   },
+   {
+    "id": "B08.01",
+    "batch": "B08",
+    "kind": "process",
+    "what": "thaw",
+    "start": 8607,
+    "end": 9087
+   },
+   {
+    "id": "B03.11",
+    "batch": "B03",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 8780,
+    "end": 8812,
+    "arm": "B"
+   },
+   {
+    "id": "B03.12",
+    "batch": "B03",
+    "kind": "process",
+    "what": "sample",
+    "start": 8812,
+    "end": 8992
+   },
+   {
+    "id": "B03.13",
+    "batch": "B03",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 8992,
+    "end": 9023,
+    "arm": "B"
+   },
+   {
+    "id": "B03.14",
+    "batch": "B03",
+    "kind": "process",
+    "what": "fill",
+    "start": 9023,
+    "end": 9383
+   },
+   {
+    "id": "B08.02",
+    "batch": "B08",
+    "kind": "move",
+    "what": "thaw -> centrifuge",
+    "start": 9087,
+    "end": 9116,
+    "arm": "A"
+   },
+   {
+    "id": "B06.08",
+    "batch": "B06",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 9116,
+    "end": 9146,
+    "arm": "A"
+   },
+   {
+    "id": "B08.03",
+    "batch": "B08",
+    "kind": "process",
+    "what": "wash",
+    "start": 9116,
+    "end": 9716
+   },
+   {
+    "id": "B06.09",
+    "batch": "B06",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 9146,
+    "end": 9176,
+    "arm": "B"
+   },
+   {
+    "id": "B06.10",
+    "batch": "B06",
+    "kind": "process",
+    "what": "incubate",
+    "start": 9176,
+    "end": 12776
+   },
+   {
+    "id": "B03.15",
+    "batch": "B03",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 9383,
+    "end": 9409,
+    "arm": "B"
+   },
+   {
+    "id": "B08.04",
+    "batch": "B08",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 9716,
+    "end": 9745,
+    "arm": "B"
+   },
+   {
+    "id": "B08.05",
+    "batch": "B08",
+    "kind": "process",
+    "what": "count",
+    "start": 9745,
+    "end": 9925
+   },
+   {
+    "id": "B08.06",
+    "batch": "B08",
+    "kind": "move",
+    "what": "counter -> liquid_handler",
+    "start": 9925,
+    "end": 9955,
+    "arm": "A"
+   },
+   {
+    "id": "B08.07",
+    "batch": "B08",
+    "kind": "process",
+    "what": "seed",
+    "start": 9955,
+    "end": 10675
+   },
+   {
+    "id": "B05.11",
+    "batch": "B05",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 10663,
+    "end": 10695,
+    "arm": "B"
+   },
+   {
+    "id": "B08.08",
+    "batch": "B08",
+    "kind": "move",
+    "what": "liquid_handler -> shelf",
+    "start": 10675,
+    "end": 10705,
+    "arm": "A"
+   },
+   {
+    "id": "B05.12",
+    "batch": "B05",
+    "kind": "process",
+    "what": "sample",
+    "start": 10695,
+    "end": 10875
+   },
+   {
+    "id": "B08.09",
+    "batch": "B08",
+    "kind": "move",
+    "what": "shelf -> incubator",
+    "start": 10705,
+    "end": 10735,
+    "arm": "B"
+   },
+   {
+    "id": "B08.10",
+    "batch": "B08",
+    "kind": "process",
+    "what": "incubate",
+    "start": 10735,
+    "end": 14335
+   },
+   {
+    "id": "B05.13",
+    "batch": "B05",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 10875,
+    "end": 10906,
+    "arm": "B"
+   },
+   {
+    "id": "B05.14",
+    "batch": "B05",
+    "kind": "process",
+    "what": "fill",
+    "start": 10906,
+    "end": 11266
+   },
+   {
+    "id": "B07.07",
+    "batch": "B07",
+    "kind": "move",
+    "what": "incubator -> centrifuge",
+    "start": 11087,
+    "end": 11118,
+    "arm": "B"
+   },
+   {
+    "id": "B07.08",
+    "batch": "B07",
+    "kind": "process",
+    "what": "wash",
+    "start": 11118,
+    "end": 11718
+   },
+   {
+    "id": "B05.15",
+    "batch": "B05",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 11266,
+    "end": 11292,
+    "arm": "B"
+   },
+   {
+    "id": "B07.09",
+    "batch": "B07",
+    "kind": "move",
+    "what": "centrifuge -> counter",
+    "start": 11718,
+    "end": 11747,
+    "arm": "B"
+   },
+   {
+    "id": "B07.10",
+    "batch": "B07",
+    "kind": "process",
+    "what": "count",
+    "start": 11747,
+    "end": 11927
+   },
+   {
+    "id": "B07.11",
+    "batch": "B07",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 11927,
+    "end": 11958,
+    "arm": "B"
+   },
+   {
+    "id": "B07.12",
+    "batch": "B07",
+    "kind": "process",
+    "what": "fill",
+    "start": 11958,
+    "end": 12318
+   },
+   {
+    "id": "B07.13",
+    "batch": "B07",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 12318,
+    "end": 12344,
+    "arm": "B"
+   },
+   {
+    "id": "B06.11",
+    "batch": "B06",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 12776,
+    "end": 12808,
+    "arm": "B"
+   },
+   {
+    "id": "B06.12",
+    "batch": "B06",
+    "kind": "process",
+    "what": "sample",
+    "start": 12808,
+    "end": 12988
+   },
+   {
+    "id": "B06.13",
+    "batch": "B06",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 12988,
+    "end": 13019,
+    "arm": "B"
+   },
+   {
+    "id": "B06.14",
+    "batch": "B06",
+    "kind": "process",
+    "what": "fill",
+    "start": 13019,
+    "end": 13379
+   },
+   {
+    "id": "B06.15",
+    "batch": "B06",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 13379,
+    "end": 13405,
+    "arm": "B"
+   },
+   {
+    "id": "B08.11",
+    "batch": "B08",
+    "kind": "move",
+    "what": "incubator -> counter",
+    "start": 14335,
+    "end": 14367,
+    "arm": "B"
+   },
+   {
+    "id": "B08.12",
+    "batch": "B08",
+    "kind": "process",
+    "what": "sample",
+    "start": 14367,
+    "end": 14547
+   },
+   {
+    "id": "B08.13",
+    "batch": "B08",
+    "kind": "move",
+    "what": "counter -> fill",
+    "start": 14547,
+    "end": 14578,
+    "arm": "B"
+   },
+   {
+    "id": "B08.14",
+    "batch": "B08",
+    "kind": "process",
+    "what": "fill",
+    "start": 14578,
+    "end": 14938
+   },
+   {
+    "id": "B08.15",
+    "batch": "B08",
+    "kind": "move",
+    "what": "fill -> out",
+    "start": 14938,
+    "end": 14964,
+    "arm": "B"
+   }
+  ]
+ }
+]

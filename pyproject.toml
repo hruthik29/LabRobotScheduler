@@ -1,0 +1,34 @@
+[project]
+name = "labsched"
+version = "0.1.0"
+description = "Plans, checks and replans robot work in a cell therapy lab, with OR-Tools CP-SAT"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Hruthik Narayan Sarva" }]
+dependencies = ["ortools>=9.12"]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6", "mypy>=1.11"]
+
+[project.scripts]
+labsched = "labsched.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/labsched"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.mypy]
+strict = true
+packages = ["labsched"]

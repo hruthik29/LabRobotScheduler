@@ -1,0 +1,60 @@
+:root{color-scheme:light dark;--page:#f9f9f9;--surface:#fff;--ink:#191919;--soft:#5c5c5c;--line:#dedede;--grid:#e7e7e7;--axis:#c2c2c2;--accent:#257de0;--critical:#dc3c3d;--good:#006c10;--pick:#e8f1fc;--down:#8a8a8a;
+  --s1:#257de0;--s2:#f47230;--s3:#00b894;--s4:#f2a600;--s5:#ee7fac;--s6:#008a17}
+@media(prefers-color-scheme:dark){svg .on4{fill:#fff}:root{--page:#0b0b0b;--surface:#191919;--ink:#efefef;--soft:#a6a6a6;--line:#383838;--grid:#303030;--axis:#474747;--accent:#338ced;--good:#53c556;--pick:#16293f;--down:#8f8f8f;
+  --s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--s5:#e24d8b;--s6:#0aac23}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1040px;margin:0 auto;padding:40px 20px 80px}
+.name{font-weight:700;margin:0 0 28px;letter-spacing:-.01em}
+h1{font-size:clamp(1.9rem,5.2vw,3.1rem);line-height:1.08;letter-spacing:-.03em;margin:0 0 16px;max-width:15em;text-wrap:balance}
+h2{font-size:1.5rem;letter-spacing:-.02em;margin:0 0 8px}
+h3{font-size:1.05rem;margin:0}
+.lead{font-size:1.16rem;color:var(--soft);max-width:40em;margin:0}
+section{margin-top:64px}p{max-width:44em}
+.sub{color:var(--soft);font-size:.92rem;margin:4px 0 0}
+button{font:inherit;color:inherit;cursor:pointer}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.pick button{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:.92rem}
+.pick button[aria-pressed=true]{background:var(--ink);color:var(--page);border-color:var(--ink)}
+.pick+.pick{margin-top:8px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+figure{margin:12px 0 0;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 10px;overflow-x:auto}
+.gantt{min-width:760px}
+svg{display:block;width:100%;height:auto}
+svg text{fill:var(--soft);font-size:12px;font-variant-numeric:tabular-nums}
+svg .rowname{fill:var(--ink);font-size:12.5px}
+svg .grid{stroke:var(--grid);stroke-width:1}
+svg .axis{stroke:var(--axis);stroke-width:1}
+svg .bar{cursor:default}
+svg .wait{opacity:.16}
+svg .done{opacity:.32}
+svg .now{stroke:var(--soft);stroke-width:1.5;stroke-dasharray:6 4}
+svg .downband{fill:var(--down);opacity:.25}
+svg .jamline{stroke:var(--critical);stroke-width:1.5;stroke-dasharray:6 4}
+svg .inbar{font-size:10.5px;font-weight:650;pointer-events:none;fill:#fff}
+svg .on4{fill:#0b0b0b}
+svg .hot{filter:brightness(1.15) saturate(1.1)}
+svg .latemark{fill:var(--critical)}
+svg .val{fill:var(--ink);font-size:12.5px}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:.88rem;color:var(--soft);margin:18px 0 0}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:18px 0 0}
+.stat{border-top:2px solid var(--ink);padding-top:8px}
+.stat b{display:block;font-size:2rem;letter-spacing:-.03em;line-height:1.1}
+.stat span{color:var(--soft);font-size:.88rem}
+.stats.small .stat b{font-size:1.5rem}
+.bad{color:var(--critical)}.ok{color:var(--good)}
+.versus{display:grid;grid-template-columns:minmax(0,1fr);gap:36px;margin-top:24px}.versus>div{min-width:0}
+.late{list-style:none;padding:0;margin:10px 0 0;font-size:.88rem}
+.late li{display:flex;gap:8px;align-items:baseline;max-width:none}.late li+li{margin-top:4px}
+.late .icon{color:var(--critical);font-weight:700}.late .okicon{color:var(--good);font-weight:700}.late .more{color:var(--soft);padding-left:1.3em}
+.note{font-size:.9rem;color:var(--soft)}
+details{margin-top:12px}.scroll{overflow-x:auto;max-height:420px;overflow-y:auto}
+table{border-collapse:collapse;font-size:.86rem;font-variant-numeric:tabular-nums;margin-top:10px}
+th,td{text-align:left;padding:5px 12px 5px 0;border-bottom:1px solid var(--line);white-space:nowrap}
+th{position:sticky;top:0;background:var(--page)}
+#tip{position:fixed;z-index:2;background:var(--ink);color:var(--page);font-size:.85rem;padding:8px 11px;border-radius:7px;pointer-events:none;max-width:300px}
+#tip b{display:block;font-size:.95rem}
+a{color:inherit;text-underline-offset:3px}li{max-width:44em}ul{padding-left:1.2em}ul li+li{margin-top:8px}
+.links{margin-top:24px;font-weight:650}
+#results h3{margin-top:40px}#results h3:first-child{margin-top:8px}

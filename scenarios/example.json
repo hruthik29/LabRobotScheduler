@@ -1,0 +1,199 @@
+{
+ "layout": {
+  "speed": 0.25,
+  "handling": 10,
+  "arms": [
+   {
+    "name": "A",
+    "x": 0.0,
+    "y": 0.0,
+    "reach": 1.0
+   },
+   {
+    "name": "B",
+    "x": 1.6,
+    "y": 0.0,
+    "reach": 1.0
+   }
+  ],
+  "instruments": [
+   {
+    "name": "store",
+    "x": -0.9,
+    "y": 0.0,
+    "capacity": 12,
+    "kind": "storage"
+   },
+   {
+    "name": "thaw",
+    "x": -0.55,
+    "y": 0.65,
+    "capacity": 1
+   },
+   {
+    "name": "liquid_handler",
+    "x": -0.55,
+    "y": -0.65,
+    "capacity": 1
+   },
+   {
+    "name": "centrifuge",
+    "x": 0.8,
+    "y": 0.55,
+    "capacity": 2
+   },
+   {
+    "name": "counter",
+    "x": 0.8,
+    "y": -0.55,
+    "capacity": 1
+   },
+   {
+    "name": "shelf",
+    "x": 0.8,
+    "y": 0.0,
+    "capacity": 2,
+    "kind": "handoff"
+   },
+   {
+    "name": "incubator",
+    "x": 2.4,
+    "y": 0.5,
+    "capacity": 4
+   },
+   {
+    "name": "fill",
+    "x": 2.4,
+    "y": -0.5,
+    "capacity": 1
+   },
+   {
+    "name": "out",
+    "x": 2.5,
+    "y": 0.0,
+    "capacity": 12,
+    "kind": "storage"
+   }
+  ]
+ },
+ "processes": {
+  "car-t": [
+   {
+    "step": "thaw",
+    "at": "thaw",
+    "minutes": 8
+   },
+   {
+    "step": "wash",
+    "at": "centrifuge",
+    "minutes": 10,
+    "within": 10
+   },
+   {
+    "step": "count",
+    "at": "counter",
+    "minutes": 3,
+    "within": 15
+   },
+   {
+    "step": "seed",
+    "at": "liquid_handler",
+    "minutes": 12,
+    "within": 15
+   },
+   {
+    "step": "incubate",
+    "at": "incubator",
+    "minutes": [
+     60,
+     90
+    ],
+    "within": 10
+   },
+   {
+    "step": "sample",
+    "at": "counter",
+    "minutes": 3,
+    "within": 20
+   },
+   {
+    "step": "fill",
+    "at": "fill",
+    "minutes": 6,
+    "within": 30
+   }
+  ],
+  "expansion": [
+   {
+    "step": "thaw",
+    "at": "thaw",
+    "minutes": 8
+   },
+   {
+    "step": "seed",
+    "at": "liquid_handler",
+    "minutes": 8,
+    "within": 10
+   },
+   {
+    "step": "incubate",
+    "at": "incubator",
+    "minutes": [
+     45,
+     60
+    ],
+    "within": 10
+   },
+   {
+    "step": "wash",
+    "at": "centrifuge",
+    "minutes": 10,
+    "within": 10
+   },
+   {
+    "step": "count",
+    "at": "counter",
+    "minutes": 3,
+    "within": 15
+   },
+   {
+    "step": "fill",
+    "at": "fill",
+    "minutes": 6,
+    "within": 20
+   }
+  ]
+ },
+ "batches": [
+  {
+   "name": "B01",
+   "process": "car-t",
+   "release": 0.0
+  },
+  {
+   "name": "B02",
+   "process": "expansion",
+   "release": 0.0
+  },
+  {
+   "name": "B03",
+   "process": "expansion",
+   "release": 0.0
+  },
+  {
+   "name": "B04",
+   "process": "car-t",
+   "release": 0.0
+  },
+  {
+   "name": "B05",
+   "process": "car-t",
+   "release": 0.0
+  },
+  {
+   "name": "B06",
+   "process": "expansion",
+   "release": 0.0
+  }
+ ]
+}
